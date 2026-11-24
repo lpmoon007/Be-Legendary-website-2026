@@ -35,7 +35,7 @@ const schema = [
       { '@type': 'Question', name: 'What is the Executive Team Diagnostic?', acceptedAnswer: { '@type': 'Answer', text: 'A structured, roughly three-week read on how your executive team actually works. We interview the CEO and each executive, observe a live leadership meeting, and analyze how the team decides, disagrees and follows through, mapped across the four disciplines and the Flag of the Flag Model. You get a readout to the CEO first, then the team, with a cost estimate for your specific dysfunction and a clear go or no-go recommendation.' } },
       { '@type': 'Question', name: 'What happens during the Diagnostic?', acceptedAnswer: { '@type': 'Answer', text: 'Three things over about three weeks: confidential interviews with the CEO and each executive; observation of one live leadership meeting, where we watch how decisions actually get made; and an analysis that turns both into a picture of where the team breaks first. The readout goes to the CEO first, then to the team.' } },
       { '@type': 'Question', name: 'How long does it take, and what does it cost?', acceptedAnswer: { '@type': 'Answer', text: 'About three weeks from start to readout. It is $15,000 to $25,000, and it credits toward the Performance Partnership if you proceed.' } },
-      { '@type': 'Question', name: 'Do we need to run the Leadership Failure Simulation first?', acceptedAnswer: { '@type': 'Answer', text: 'No. The Team LFS is an optional instrument. It can run before or inside the Diagnostic when you want the read instrumented with live behavioral evidence, but the Diagnostic stands on its own.' } },
+      { '@type': 'Question', name: 'Do we need to run the Leadership Failure Experience first?', acceptedAnswer: { '@type': 'Answer', text: 'No. The Team LFE is an optional instrument. It can run before or inside the Diagnostic when you want the read instrumented with live behavioral evidence, but the Diagnostic stands on its own.' } },
       { '@type': 'Question', name: 'What do we walk away with?', acceptedAnswer: { '@type': 'Answer', text: 'A readout for the CEO and then the team: where the team breaks first, mapped to the four disciplines and the Flag; a cost estimate for your specific dysfunction; and a clear go or no-go recommendation. If the partnership is not the right fit, we say so.' } },
     ],
   },
@@ -148,14 +148,14 @@ const getList = [
       <PressStrip variant="light" maxWidth={1080} />
     </div>
 
-    <!-- PRICE + OPTIONAL LFS + PARTNERSHIP -->
+    <!-- PRICE + OPTIONAL LFE + PARTNERSHIP -->
     <section style="max-width:1080px;margin:80px auto 0;padding:0 32px;">
       <div style="background:#F6F1E7;border:1px solid rgba(100,1,10,0.16);border-radius:20px;padding:40px 42px;display:grid;grid-template-columns:1.15fr 0.85fr;gap:36px;align-items:center;" class="bl-grid-collapse bl-grid-collapse--gap">
         <div>
           <p style="font-size:12.5px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:#C04A26;margin-bottom:14px;">Investment</p>
           <p style="font-family:'Newsreader',serif;font-size:40px;color:#3A0A0C;line-height:1.05;">$15K&ndash;$25K</p>
           <p style="font-size:15px;color:#6B5A54;margin:8px 0 18px;">~3 weeks &middot; credited toward the Performance Partnership if you proceed</p>
-          <p style="font-size:16px;line-height:1.65;color:#4A3A34;max-width:56ch;">Every paid step credits 50% toward the next, so starting here is never wasted spend. Want the read instrumented with live behavioral evidence? The <a href={SLUGS.teamLfs} style="color:#C04A26;text-decoration:underline;">Team Leadership Failure Simulation</a> is an optional instrument that can run before or inside the Diagnostic.</p>
+          <p style="font-size:16px;line-height:1.65;color:#4A3A34;max-width:56ch;">Every paid step credits 50% toward the next, so starting here is never wasted spend. Want the read instrumented with live behavioral evidence? The <a href={SLUGS.teamLfs} style="color:#C04A26;text-decoration:underline;">Team Leadership Failure Experience</a> is an optional instrument that can run before or inside the Diagnostic.</p>
         </div>
         <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start;">
           <a href={CTA_URL} target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#64010a;color:#F6EFE0;padding:15px 26px;border-radius:10px;font-weight:700;font-size:15.5px;text-decoration:none;">Book a Calibration Call &rarr;</a>
@@ -169,7 +169,7 @@ const getList = [
       <p style="font-size:11.5px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:#C04A26;margin-bottom:16px;">Keep reading</p>
       <div style="display:grid;gap:12px;">
         <a href={SLUGS.teamLfs} style="display:flex;align-items:center;justify-content:space-between;gap:16px;text-decoration:none;background:#F4F0E7;border:1px solid rgba(27,24,16,0.12);border-radius:12px;padding:18px 22px;">
-          <span style="font-family:'Newsreader',serif;font-size:19px;color:#1B1810;line-height:1.25;">Team LFS: the instrumented behavioral read</span>
+          <span style="font-family:'Newsreader',serif;font-size:19px;color:#1B1810;line-height:1.25;">Team LFE: the instrumented behavioral read</span>
           <span style="color:#C04A26;font-weight:700;font-size:16px;">&rarr;</span>
         </a>
         <a href={SLUGS.howWeWorkTogether} style="display:flex;align-items:center;justify-content:space-between;gap:16px;text-decoration:none;background:#F4F0E7;border:1px solid rgba(27,24,16,0.12);border-radius:12px;padding:18px 22px;">

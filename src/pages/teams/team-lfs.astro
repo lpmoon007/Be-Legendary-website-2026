@@ -8,16 +8,16 @@ import PressStrip from '../../components/PressStrip.astro';
 import { SLUGS, CTA_URL, ORG_ID, DEMO_URL } from '../../lib/site';
 
 const path = SLUGS.teamLfs;
-const title = 'Team LFS: The Instrumented Read on Your Executive Team';
+const title = 'Team LFE: The Instrumented Read on Your Executive Team';
 const description =
-  "A live behavioral simulation that surfaces how your executive team actually breaks under pressure — real observed actions, not self-report, with a baseline.";
+  "A leadership failure simulation — a live behavioral read that surfaces how your executive team actually breaks under pressure in real observed actions, not self-report, with a measurable baseline.";
 
 // JSON-LD — Service (provider by @id) + FAQPage. Types preserved from the design.
 const schema = [
   {
     '@type': 'Service',
-    name: 'Team LFS — Team Leadership Failure Simulation',
-    alternateName: 'Team LFS',
+    name: 'Team LFE — Team Leadership Failure Experience',
+    alternateName: ['Team LFE', 'Team Leadership Failure Simulation', 'Leadership Failure Simulation'],
     provider: { '@id': ORG_ID },
     serviceType: 'Executive team behavioral simulation',
     description:
@@ -26,15 +26,15 @@ const schema = [
   {
     '@type': 'FAQPage',
     mainEntity: [
-      { '@type': 'Question', name: 'How is Team LFS different from a team assessment survey?', acceptedAnswer: { '@type': 'Answer', text: "Surveys and 360s capture what people say about themselves and each other. Team LFS captures what they actually do. Your team works through a live crisis scenario built from your own organization's context — each person plays themselves, decisions ripple to affect what everyone else sees, and every action is logged. The result is behavioral evidence of how your team coordinates and breaks under real ambiguity, not opinions about it." } },
-      { '@type': 'Question', name: 'What does Team LFS produce?', acceptedAnswer: { '@type': 'Answer', text: 'Three things: an individual report for each leader with trait-by-trait analysis backed by what they actually did in the simulation; a team dynamics report mapping influence, coordination patterns and where your collective failure modes appear; and a measurable FlagScore baseline plus a 30-day lead-measure commitment per participant. That becomes the blueprint for the engagement we design around your real fault lines, not generic ones.' } },
-      { '@type': 'Question', name: 'Can I run it on myself before bringing the team?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. ELFS — the Executive Leadership Failure Simulation, the solo, roughly 30-minute version for the CEO — is the low-risk way to feel the simulation on yourself first, with a written report on where you default to comfort over truth. If you proceed to the full team run, your ELFS fee credits 50% toward it.' } },
+      { '@type': 'Question', name: 'How is Team LFE different from a team assessment survey?', acceptedAnswer: { '@type': 'Answer', text: "Surveys and 360s capture what people say about themselves and each other. Team LFE captures what they actually do. Your team works through a live crisis scenario built from your own organization's context — each person plays themselves, decisions ripple to affect what everyone else sees, and every action is logged. The result is behavioral evidence of how your team coordinates and breaks under real ambiguity, not opinions about it." } },
+      { '@type': 'Question', name: 'What does Team LFE produce?', acceptedAnswer: { '@type': 'Answer', text: 'Three things: an individual report for each leader with trait-by-trait analysis backed by what they actually did in the simulation; a team dynamics report mapping influence, coordination patterns and where your collective failure modes appear; and a measurable FlagScore baseline plus a 30-day lead-measure commitment per participant. That becomes the blueprint for the engagement we design around your real fault lines, not generic ones.' } },
+      { '@type': 'Question', name: 'Can I run it on myself before bringing the team?', acceptedAnswer: { '@type': 'Answer', text: 'Yes. ELFE — the Executive Leadership Failure Experience, the solo, roughly 30-minute version for the CEO — is the low-risk way to feel the simulation on yourself first, with a written report on where you default to comfort over truth. If you proceed to the full team run, your ELFE fee credits 50% toward it.' } },
     ],
   },
 ];
 
 // What the read feeds into — the intervention is engineered around the fault
-// line Team LFS surfaces, not pulled off a shelf.
+// line Team LFE surfaces, not pulled off a shelf.
 const interventions = [
   { name: 'Single Discipline Sprint', href: `${SLUGS.howWeWorkTogether}#discipline-sprint`, note: 'When the break is concentrated in one discipline, a focused 90-day sprint rebuilds exactly that — fast, fixed-fee, immediate start.' },
   { name: 'Performance Partnership', href: `${SLUGS.howWeWorkTogether}#performance-partnership`, note: 'When the dysfunction is systemic, the 12-month engagement installs the Flag Model and stays accountable to a measured outcome, quarter over quarter.' },
@@ -45,7 +45,7 @@ const interventions = [
   description={description}
   path={path}
   ogType="website"
-  ogTitle="Team LFS — the instrumented read on your executive team"
+  ogTitle="Team LFE — the instrumented read on your executive team"
   ogDescription="We don't guess how your team breaks. We watch it happen — safely — with a measurable baseline, then build the work around it."
   bodyBg="#EFE9DD"
   schema={schema}
@@ -57,11 +57,11 @@ const interventions = [
     <!-- HERO -->
     <section style="max-width:1080px;margin:0 auto;padding:64px 32px 0;">
       <nav aria-label="Breadcrumb" style="font-size:13px;color:#8A6A64;margin-bottom:22px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
-        <a href="/" style="color:inherit;text-decoration:none;">Home</a><span>/</span><a href={SLUGS.teams} style="color:inherit;text-decoration:none;">For Teams</a><span>/</span><span style="color:#64010a;">Team LFS</span>
+        <a href="/" style="color:inherit;text-decoration:none;">Home</a><span>/</span><a href={SLUGS.teams} style="color:inherit;text-decoration:none;">For Teams</a><span>/</span><span style="color:#64010a;">Team LFE</span>
       </nav>
       <p style="display:inline-flex;align-items:center;gap:9px;font-size:12.5px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:#C04A26;margin-bottom:22px;"><span style="width:7px;height:7px;border-radius:50%;background:#C04A26;"></span>The instrumented read</p>
       <h1 style="font-family:'Newsreader',serif;font-weight:400;font-size:clamp(38px,5.4vw,66px);line-height:1.0;letter-spacing:-0.022em;color:#3A0A0C;max-width:17ch;">We don't guess how your team breaks. <span style="font-style:italic;color:#C04A26;">We watch it happen.</span></h1>
-      <p class="bl-speakable" style="margin-top:24px;font-size:19px;line-height:1.6;color:#4A3A34;max-width:54ch;"><strong style="color:#3A0A0C;">Team LFS</strong> &mdash; the Team Leadership Failure Simulation &mdash; is a live <a href={SLUGS.whatIsLeadershipSimulation} style="color:#C04A26;text-decoration:underline;">leadership simulation</a> built from your own company's reality. It surfaces exactly how your executive team coordinates and cracks under pressure, in real observed behavior with a measurable baseline. When a conversation isn't enough and you want the read <em style="font-style:italic;">instrumented</em>, this is it.</p>
+      <p class="bl-speakable" style="margin-top:24px;font-size:19px;line-height:1.6;color:#4A3A34;max-width:54ch;"><strong style="color:#3A0A0C;">Team LFE</strong> &mdash; the Team Leadership Failure Experience &mdash; is a live <a href={SLUGS.whatIsLeadershipSimulation} style="color:#C04A26;text-decoration:underline;">leadership simulation</a> &mdash; a leadership failure simulation built from your own company's reality. It surfaces exactly how your executive team coordinates and cracks under pressure, in real observed behavior with a measurable baseline. When a conversation isn't enough and you want the read <em style="font-style:italic;">instrumented</em>, this is it.</p>
       <div style="margin-top:32px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;">
         <a href={CTA_URL} target="_blank" rel="noopener" style="background:#C04A26;color:#fff;text-decoration:none;padding:16px 28px;border-radius:10px;font-weight:700;font-size:16px;display:inline-flex;align-items:center;gap:9px;box-shadow:0 14px 34px -16px rgba(192,74,38,0.6);">Book a Calibration Call <span>&rarr;</span></a>
         <a href="#how" style="color:#64010a;text-decoration:none;font-weight:700;font-size:15px;">How it works &darr;</a>
@@ -142,17 +142,17 @@ const interventions = [
       <PressStrip variant="light" maxWidth={1080} />
     </div>
 
-    <!-- RUN IT ON YOURSELF FIRST (ELFS fold-in) -->
+    <!-- RUN IT ON YOURSELF FIRST (ELFE fold-in) -->
     <section style="max-width:1080px;margin:80px auto 0;padding:0 32px;">
       <div style="background:#F6F1E7;border:1px solid rgba(100,1,10,0.16);border-radius:20px;padding:40px 42px;display:grid;grid-template-columns:1.15fr 0.85fr;gap:36px;align-items:center;" class="bl-grid-collapse">
         <div>
           <p style="font-size:12.5px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:#C04A26;margin-bottom:14px;">De-risk it — run it on yourself first</p>
           <h2 style="font-family:'Newsreader',serif;font-weight:400;font-size:clamp(24px,3vw,34px);line-height:1.12;color:#3A0A0C;margin-bottom:14px;">Feel the simulation before you bring the team.</h2>
-          <p style="font-size:16.5px;line-height:1.65;color:#5A4A44;max-width:56ch;"><strong style="color:#3A0A0C;">ELFS</strong> — the Executive Leadership Failure Simulation, the solo, roughly 30-minute version for the CEO — puts you under the same pressure and returns a written report on where you default to comfort over truth. It's the low-risk way to experience the work on yourself first. If you proceed to the full team run, your ELFS fee credits 50% toward it.</p>
+          <p style="font-size:16.5px;line-height:1.65;color:#5A4A44;max-width:56ch;"><strong style="color:#3A0A0C;">ELFE</strong> — the Executive Leadership Failure Experience, the solo, roughly 30-minute version for the CEO — puts you under the same pressure and returns a written report on where you default to comfort over truth. It's the low-risk way to experience the work on yourself first. If you proceed to the full team run, your ELFE fee credits 50% toward it.</p>
         </div>
         <div style="display:flex;flex-direction:column;align-items:flex-start;gap:14px;">
-          <a href={SLUGS.elfs} style="display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#64010a;color:#F6EFE0;padding:15px 26px;border-radius:10px;font-weight:700;font-size:15.5px;text-decoration:none;">See how ELFS works &rarr;</a>
-          <a href={DEMO_URL} target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:7px;color:#64010a;font-weight:700;font-size:15px;text-decoration:none;">See a live LFS demo profile <span aria-hidden="true">&#8599;</span></a>
+          <a href={SLUGS.elfs} style="display:inline-flex;align-items:center;justify-content:center;gap:8px;background:#64010a;color:#F6EFE0;padding:15px 26px;border-radius:10px;font-weight:700;font-size:15.5px;text-decoration:none;">See how ELFE works &rarr;</a>
+          <a href={DEMO_URL} target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:7px;color:#64010a;font-weight:700;font-size:15px;text-decoration:none;">See a live LFE demo profile <span aria-hidden="true">&#8599;</span></a>
         </div>
       </div>
     </section>
@@ -162,7 +162,7 @@ const interventions = [
       <div style="background:linear-gradient(180deg,#211D15,#1A160F);border-radius:20px;padding:48px 46px;">
         <p style="font-size:12.5px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:#E9A98F;margin-bottom:14px;">Then — the intervention it points to</p>
         <h2 style="font-family:'Newsreader',serif;font-weight:400;font-size:clamp(24px,3vw,34px);line-height:1.12;color:#FBF3E7;margin-bottom:14px;max-width:22ch;">The read tells us what to build. Then we build it.</h2>
-        <p style="font-size:16px;line-height:1.65;color:rgba(246,239,224,0.82);max-width:64ch;">Team LFS shows exactly where the team breaks. What comes next is engineered around that fault line &mdash; never pulled off a shelf. Depending on what surfaces, that&rsquo;s a focused 90-day sprint on one discipline, or the full Performance Partnership. Evidence in, transformation out.</p>
+        <p style="font-size:16px;line-height:1.65;color:rgba(246,239,224,0.82);max-width:64ch;">Team LFE shows exactly where the team breaks. What comes next is engineered around that fault line &mdash; never pulled off a shelf. Depending on what surfaces, that&rsquo;s a focused 90-day sprint on one discipline, or the full Performance Partnership. Evidence in, transformation out.</p>
 
         <div class="bl-grid-collapse bl-grid-collapse--gap" style="margin-top:34px;display:grid;grid-template-columns:repeat(2,1fr);gap:16px;">
           {interventions.map((i) => (

@@ -47,7 +47,7 @@ const schema = [
   { '@type': 'Book', '@id': 'https://www.belegendary.org/roadmap-to-success/#book', name: 'Roadmap to Success', isbn: '978-1-60013-921-5', datePublished: '2012', publisher: { '@type': 'Organization', name: 'Insight Publishing' }, author: [{ '@id': 'https://www.belegendary.org/#james' }, { '@type': 'Person', name: 'Deepak Chopra' }, { '@type': 'Person', name: 'Ken Blanchard' }], about: "A collaborative book; James Carter is featured on the cover alongside Deepak Chopra and Ken Blanchard, with the chapter \"Be Legendary.\"", url: 'https://www.belegendary.org/roadmap-to-success/', sameAs: 'https://www.amazon.com/Roadmap-Success-Dr-Deepak-Chopra-ebook/dp/B00BJAM0SA' },
   { '@type': 'DefinedTerm', '@id': 'https://www.belegendary.org/#flagmodel', name: 'The Flag Model', description: 'A leadership-execution framework with five components: a center (the Flag — the 2 to 3 operational priorities everything serves) and four disciplines that hold it upright — the Decision, the Rhythm, the Standard and the Learning — governed by the principle Truth Over Comfort.', inDefinedTermSet: 'Be Legendary' },
   { '@type': 'Service', '@id': 'https://www.belegendary.org/#partnership', name: 'Performance Partnership', provider: { '@id': 'https://www.belegendary.org/#org' }, serviceType: 'Executive team performance engagement', description: 'The engagement through which the Flag Model is installed over time, measured by FlagScore movement across quarters.' },
-  { '@type': 'Service', '@id': 'https://www.belegendary.org/#elfs', name: 'Executive Leadership Failure Simulation (ELFS)', provider: { '@id': 'https://www.belegendary.org/#org' }, serviceType: 'Executive diagnostic simulation', description: 'A solo CEO pressure simulation — where do you break first? — with an individual debrief and written report. The low-risk way to experience the diagnostic before an engagement; fees credit 50% toward the full team engagement if you move forward.' },
+  { '@type': 'Service', '@id': 'https://www.belegendary.org/#elfs', name: 'Executive Leadership Failure Experience (ELFE)', provider: { '@id': 'https://www.belegendary.org/#org' }, serviceType: 'Executive diagnostic simulation', description: 'A solo CEO pressure simulation — where do you break first? — with an individual debrief and written report. The low-risk way to experience the diagnostic before an engagement; fees credit 50% toward the full team engagement if you move forward.' },
   // FAQPage mirrors the visible FAQ below so structured data never drifts from content.
   { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
   // Client testimonials as Review nodes (entity/GEO value; Google won't render
@@ -69,7 +69,7 @@ const homeLinks = [
     label: 'How we work together',
     href: SLUGS.howWeWorkTogether,
     children: [
-      { label: 'Leadership Failure Simulation', href: SLUGS.teamLfs, desc: 'Like a flight simulator, for your leadership team' },
+      { label: 'Leadership Failure Experience', href: SLUGS.teamLfs, desc: 'Like a flight simulator, for your leadership team' },
       { label: 'Discipline Sprint', href: `${SLUGS.howWeWorkTogether}#discipline-sprint`, desc: 'A focused 90-day behavioral improvement' },
       { label: 'Performance Partnership', href: `${SLUGS.howWeWorkTogether}#performance-partnership`, desc: '12-month engagement, 10×-return guarantee' },
       { label: 'Pricing', href: SLUGS.pricing, desc: 'Every way in, with real prices' },
@@ -265,7 +265,7 @@ const homeLinks = [
         <div style="background:#FBF8F1;border:1px solid rgba(27,24,16,0.09);border-radius:18px;padding:34px;">
           <span style="font-family:'Newsreader',serif;font-size:34px;color:#C04A26;">01</span>
           <h3 style="margin-top:14px;font-size:22px;font-weight:700;">Diagnose</h3>
-          <p style="margin-top:12px;font-size:15.5px;line-height:1.58;color:#56524A;">Start free with the <a href={SLUGS.breakPointAssessment} style="color:#C04A26;text-decoration:underline;">Break-Point Self-Assessment</a>. Go deeper with the <a href={SLUGS.diagnostic} style="color:#C04A26;text-decoration:underline;">Executive Team Diagnostic</a> &mdash; a structured outside read on how your team decides, disagrees and follows through. The CEO can preview the pressure solo through <a href={SLUGS.elfs} style="color:#C04A26;text-decoration:underline;">ELFS</a> first.</p>
+          <p style="margin-top:12px;font-size:15.5px;line-height:1.58;color:#56524A;">Start free with the <a href={SLUGS.breakPointAssessment} style="color:#C04A26;text-decoration:underline;">Break-Point Self-Assessment</a>. Go deeper with the <a href={SLUGS.diagnostic} style="color:#C04A26;text-decoration:underline;">Executive Team Diagnostic</a> &mdash; a structured outside read on how your team decides, disagrees and follows through. The CEO can preview the pressure solo through <a href={SLUGS.elfs} style="color:#C04A26;text-decoration:underline;">ELFE</a> first.</p>
         </div>
         <div style="background:#FBF8F1;border:1px solid rgba(27,24,16,0.09);border-radius:18px;padding:34px;">
           <span style="font-family:'Newsreader',serif;font-size:34px;color:#C04A26;">02</span>
@@ -362,11 +362,11 @@ const homeLinks = [
         </article>
         <article style="background:#FBF8F1;border:1px solid rgba(27,24,16,0.10);border-radius:22px;padding:40px;display:flex;flex-direction:column;color:#1B1810;">
           <p style="font-size:12.5px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#8A8578;">Second door &middot; the test drive</p>
-          <h3 style="margin-top:14px;font-family:'Newsreader',serif;font-weight:500;font-size:32px;line-height:1.08;">ELFS</h3>
+          <h3 style="margin-top:14px;font-family:'Newsreader',serif;font-weight:500;font-size:32px;line-height:1.08;">ELFE</h3>
           <p style="margin-top:6px;font-family:'Newsreader',serif;font-style:italic;font-size:16px;color:#9E3A1C;">Where do you break first?</p>
           <p style="margin-top:14px;font-size:16px;line-height:1.6;color:#56524A;">The solo CEO simulation: roughly 30 minutes, an individual debrief, and a written report telling you where you chose comfort over truth. The low-risk way to feel the diagnostic before the team runs it.</p>
-          <a href={SLUGS.elfs} style="margin-top:auto;padding-top:24px;color:#C04A26;text-decoration:none;font-weight:700;font-size:16px;display:inline-flex;align-items:center;gap:8px;" onmouseover="this.querySelector('span').style.transform='translateX(4px)'" onmouseout="this.querySelector('span').style.transform='translateX(0)'">Learn how ELFS works <span style="transition:transform .2s;">&rarr;</span></a>
-          <p style="margin-top:14px;font-size:13.5px;line-height:1.5;color:#6B675E;"><strong style="color:#1B1810;">Never wasted spend:</strong> your ELFS fee credits 50% toward your full team engagement, should you decide to move forward.</p>
+          <a href={SLUGS.elfs} style="margin-top:auto;padding-top:24px;color:#C04A26;text-decoration:none;font-weight:700;font-size:16px;display:inline-flex;align-items:center;gap:8px;" onmouseover="this.querySelector('span').style.transform='translateX(4px)'" onmouseout="this.querySelector('span').style.transform='translateX(0)'">Learn how ELFE works <span style="transition:transform .2s;">&rarr;</span></a>
+          <p style="margin-top:14px;font-size:13.5px;line-height:1.5;color:#6B675E;"><strong style="color:#1B1810;">Never wasted spend:</strong> your ELFE fee credits 50% toward your full team engagement, should you decide to move forward.</p>
         </article>
       </div>
     </div>

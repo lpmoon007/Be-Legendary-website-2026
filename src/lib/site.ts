@@ -13,7 +13,7 @@ export const CTA_LABEL = 'Book a free 15-minute call';
 // Organization contactPoint in schema).
 export const BOOKING_URL = 'https://meetings-na2.hubspot.com/jcarter28';
 
-// The live LFS demo — an interactive sample profile on a separate site
+// The live LFE demo — an interactive sample profile on a separate site
 // (demo.belegendary.org) with a completely different nav, so every link to it
 // must open in a new tab (target="_blank" rel="noopener").
 export const DEMO_URL = 'https://demo.belegendary.org/';
@@ -225,11 +225,11 @@ export const SLUGS = {
   // The Executive Team Diagnostic — the ~3-week structured read (CEO and
   // executive interviews, a live leadership meeting observed, and an analysis
   // of how the team decides, disagrees and follows through) that leads into the
-  // Performance Partnership. Team LFS is an optional instrument inside it.
+  // Performance Partnership. Team LFE is an optional instrument inside it.
   diagnostic: '/teams/diagnostic/',
-  // The canonical Team LFS page — the instrumented, measured read on the team
+  // The canonical Team LFE page — the instrumented, measured read on the team
   // (behavioral simulation). The /teams/diagnostic/ slug now serves the
-  // Executive Team Diagnostic page above; its old 301 to Team LFS was removed.
+  // Executive Team Diagnostic page above; its old 301 to Team LFE was removed.
   teamLfs: '/teams/team-lfs/',
   followership: '/teams/followership/',
   corporateRetreatIdeas: '/teams/corporate-retreat-ideas/',
@@ -299,7 +299,7 @@ export const OFFER_CATALOG = {
   url: `${SITE_URL}${SLUGS.pricing}`,
   itemListElement: [
     { '@type': 'Offer', category: 'Diagnostic', priceSpecification: { '@type': 'PriceSpecification', price: 0, priceCurrency: 'USD' }, itemOffered: { '@type': 'Service', name: 'Calibration Call', serviceType: 'Executive-team fit call', url: `${SITE_URL}${CTA_URL}`, provider: { '@id': ORG_ID }, description: 'A free 15-minute call to name your team’s first break point. A calibration, not a pitch.' } },
-    { '@type': 'Offer', category: 'Diagnostic', itemOffered: { '@type': 'Service', name: 'Team LFS — Leadership Failure Simulation', serviceType: 'Executive-team diagnostic simulation', url: `${SITE_URL}${SLUGS.teamLfs}`, provider: { '@id': ORG_ID }, description: 'A live, instrumented behavioral read that shows exactly where an executive team breaks, with a FlagScore baseline.' } },
+    { '@type': 'Offer', category: 'Diagnostic', itemOffered: { '@type': 'Service', name: 'Team LFE — Leadership Failure Experience', serviceType: 'Executive-team diagnostic simulation', url: `${SITE_URL}${SLUGS.teamLfs}`, provider: { '@id': ORG_ID }, description: 'A live, instrumented behavioral read that shows exactly where an executive team breaks, with a FlagScore baseline.' } },
     { '@type': 'Offer', category: 'Diagnostic', itemOffered: { '@type': 'Service', name: 'Executive Team Diagnostic', serviceType: 'Executive team diagnostic', url: `${SITE_URL}${SLUGS.diagnostic}`, provider: { '@id': ORG_ID }, description: 'A structured outside read on how an executive team decides, disagrees and follows through: CEO and executive interviews, a live leadership meeting observed, and an analysis with a cost estimate and a clear go or no-go recommendation.' } },
     { '@type': 'Offer', category: 'For Leaders', itemOffered: { '@type': 'Service', name: 'For Leaders — Mindset development', serviceType: 'Leadership development program', url: `${SITE_URL}${SLUGS.leaders}`, provider: { '@id': ORG_ID }, description: 'The individual-leader track: Mindset Workouts and Your 30-Day Challenge that turn the legendary mindset into daily reps.' } },
   ],
