@@ -126,6 +126,37 @@ export const PARTNERS: Record<string, Partner> = {
       },
     ],
   },
+
+  cologix: {
+    slug: "cologix",
+    name: "Cologix",
+    event: "Cologix · Together We Win",
+    // Logo rendered as a wordmark lockup in the header (see PARTNER_MARKS in the
+    // cohort page); swap for the official asset via `logo` when available.
+    headline: "The room clears.",
+    headlineAccent: "The habit stays.",
+    intro:
+      "“Together We Win” only counts if it shows up on an ordinary Tuesday. Pick one small move and for the next thirty days we hold you to it by text — one nudge, one check-in, one line on how it went.",
+    source: "cologix",
+    // Three "Together We Win" commitments in the "when / instead of / I will"
+    // format — recognition, mutual help, and cross-team connection. No blurb, so
+    // the card shows the full sentence. "Credit the Team" leads (smallest daily
+    // action, needs no one else's cooperation).
+    presets: [
+      {
+        title: "Credit the Team",
+        text: "When something goes well today, instead of moving on or taking the credit, I will name one person who helped and tell them directly.",
+      },
+      {
+        title: "Open Hand",
+        text: "When I'm stuck or see a colleague stuck, instead of grinding on alone or staying out of it, I will ask for one hand or offer one.",
+      },
+      {
+        title: "Cross the Line",
+        text: "When I start a task today, instead of solving it inside my own team, I will loop in one person from a different team or function.",
+      },
+    ],
+  },
 };
 
 export function getPartner(slug: string): Partner | null {

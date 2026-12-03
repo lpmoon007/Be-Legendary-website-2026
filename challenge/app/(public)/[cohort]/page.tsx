@@ -31,6 +31,11 @@ const PARTNER_MARKS: Record<string, ReactNode> = {
       McKesson
     </span>
   ),
+  cologix: (
+    <span className="font-sans text-2xl font-800 lowercase leading-none tracking-tight text-ink-light">
+      cologix
+    </span>
+  ),
 };
 
 // Branded "skin" of the challenge for a specific client event — one route,
