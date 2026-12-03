@@ -31,11 +31,6 @@ const PARTNER_MARKS: Record<string, ReactNode> = {
       McKesson
     </span>
   ),
-  cologix: (
-    <span className="font-sans text-2xl font-800 lowercase leading-none tracking-tight text-ink-light">
-      cologix
-    </span>
-  ),
 };
 
 // Branded "skin" of the challenge for a specific client event — one route,
@@ -84,7 +79,7 @@ export default function CohortPage({ params }: { params: { cohort: string } }) {
             PARTNER_MARKS[p.slug]
           ) : p.logo ? (
             // eslint-disable-next-line @next/next/no-img-element
-            <img src={p.logo} alt={p.name} className="h-8 w-auto" />
+            <img src={p.logo} alt={p.name} className="h-7 w-auto sm:h-9" />
           ) : (
             <span className="font-serif text-lg font-500 tracking-wide text-ink-light">
               {p.name}

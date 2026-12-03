@@ -131,8 +131,9 @@ export const PARTNERS: Record<string, Partner> = {
     slug: "cologix",
     name: "Cologix",
     event: "Cologix · Together We Win",
-    // Logo rendered as a wordmark lockup in the header (see PARTNER_MARKS in the
-    // cohort page); swap for the official asset via `logo` when available.
+    // Official white-version logo (white "cologix" wordmark + blue mark), built
+    // for the dark co-brand header.
+    logo: "/partners/cologix.png",
     headline: "The room clears.",
     headlineAccent: "The habit stays.",
     intro:
