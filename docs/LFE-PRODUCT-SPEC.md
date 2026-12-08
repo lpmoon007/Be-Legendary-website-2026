@@ -1,14 +1,21 @@
 # The Leadership Failure Experience as a purchasable product
 
-**Spec v3 · 2026-12-08 · James Carter / Be Legendary**
+**Spec v4 · 2026-12-08 · James Carter / Be Legendary**
 
 A product specification for turning the Leadership Failure Experience (LFE) from a page that
 funnels every visitor to the same generic free call into a concrete, founder-delivered experience a
-CEO can say yes to — launching concierge now, with a private paid path as Stage 2.
+CEO can say yes to — launching concierge now, with a real checkout as Stage 2.
 
 > Naming is settled: **Leadership Failure Experience** is the brand (LFE / ELFE / Team LFE);
 > *leadership failure simulation* stays as the SEO/GEO search term. This spec is about the
 > **offer and the transaction**, not the name.
+
+> **Correction (v4, 2026-12-08).** Earlier versions said the site published no prices and that
+> "nothing is purchasable." That was an incomplete read — there is a full public `/pricing/` page
+> (echoed across ~7 pages) listing the whole ladder as a deliberate transparency differentiator.
+> James's decision: **keep `/pricing/` public.** The v2/v3 "no prices anywhere" line is reversed.
+> ELFE is **$3,000** (corrected from a live $7,500), credits **100%** toward Team LFE, founder-
+> delivered. The real gap was never "no prices" — it's that the funnel still ends at a call.
 
 ---
 
@@ -25,17 +32,19 @@ Ground truth from the current site (not memory — read today):
 - `CTA_URL = /book/` → a free 15-minute HubSpot calibration call. Every primary button leads here.
 - ELFE's hero button says **"Request your ELFE"** and promises *"no sales call required to start"* —
   but it routes to `/book/`, i.e. a sales call. The promise is already contradicted.
-- **No price** appears on ELFE or Team LFE. Neither is in the buyable sense a product.
-- The `OfferCatalog` JSON-LD carries a price on exactly one thing: the Calibration Call, at **$0**.
-  ELFE isn't in the catalog at all.
-- There is **no payment rail** anywhere in the codebase — no Stripe, no HubSpot payment link, no checkout.
+- Prices *are* published — a dedicated `/pricing/` page lists the whole ladder, echoed across ~7
+  pages. The ELFE/Team LFE product pages just don't repeat the number. *(Corrects v1, which claimed
+  no price appears anywhere.)*
+- There is **no payment rail** anywhere in the codebase — no Stripe, no HubSpot payment link, no
+  checkout. The prices are readable, not transactable.
 
-So the citation → click-through → **purchase** chain breaks at the last link. AI engines send a
-warm CEO to a page that can only offer them a meeting. That's why the commercial-intent coverage
-is 0% and the leads are 0: we never gave the internet a thing to point at that costs money and
-can be bought.
+So the citation → click-through → **transaction** chain breaks at the last link. A warm CEO can
+read the number but can't *do* anything except book a meeting; every path ends at the same free
+call. That's why the commercial-intent coverage is 0% and the leads are 0 — not missing prices, a
+missing next step.
 
-**The fix is not more content. It is a purchasable foothold.** The LFE is it.
+**The fix is not more content, and not more price transparency — it's a concrete foothold a CEO can
+act on.** The LFE is it.
 
 ---
 
@@ -43,16 +52,16 @@ can be bought.
 
 One cheap, de-risked thing a CEO buys alone, that earns the right to the expensive thing.
 
-| Tier | What it is | Who buys | Delivery | Price (private target — never published) | Role |
+| Tier | What it is | Who buys | Delivery | Price (published on /pricing/) | Role |
 |---|---|---|---|---|---|
-| **ELFE** | Solo ~30-min leadership failure simulation for the CEO + live debrief + written report | CEO, alone, no committee | **James, live over video** (concierge v1) | **$3,000** (private anchor; may be comped) | **The foothold** |
-| **Team LFE** | Live instrumented simulation, up to 8 execs + individual/team reports + FlagScore baseline + 30-day commitments | CEO buys for the team | Remote sim + **Zoom debrief included** (in-person = premium add-on) | **$25k–$35k** (private target) | The core experience |
+| **ELFE** | Solo ~30-min leadership failure simulation for the CEO + live debrief + written report | CEO, alone, no committee | **James, live over video** (concierge v1) | **$3,000** (may be comped) | **The foothold** |
+| **Team LFE** | Live instrumented simulation, up to 8 execs + individual/team reports + FlagScore baseline + 30-day commitments | CEO buys for the team | Remote sim + **Zoom debrief included** (in-person = premium add-on) | **$28k–$35k** | The core experience |
 | **Interventions** | Single Discipline Sprint (90-day) or Performance Partnership (12-mo) | Earned by the read | Engagement | $75k–$500k+ | The expand |
 
-> **Pricing is private, by decision (2026-12-08).** None of these numbers go on the site —
-> publishing them cheapens a high-end service and invites comparison-shopping. They are internal
-> targets, revealed to a buyer privately. What stays public is that these are *purchasable*, not
-> what they cost.
+> **Pricing stays public, by decision (2026-12-08).** The `/pricing/` ladder is a deliberate
+> transparency differentiator ("most firms won't name a number; here's the whole ladder, in the
+> open") and it stays. ELFE is published at **$3,000**, credits **100%** toward Team LFE. *(This
+> reverses the short-lived v2/v3 "no published prices" decision.)*
 
 The foothold is **ELFE**, and the single most important change in this spec is making ELFE a
 real transaction. Everything else is a quality pass on products that already have good pages.
@@ -110,9 +119,9 @@ automatically, so we don't take money for something we can't fulfill on demand. 
    > **not** a generic "calibration call" or "discovery call." Same button destination, a completely
    > different promise. If it reads like another free call, it will perform like one.
 
-2. **$3,000 is the private anchor.** It never appears on the page. James references it live when it
-   fits, and **100% of it credits toward Team LFE** if the CEO proceeds. For a comped session the
-   anchor still sets the value of what was given.
+2. **$3,000 is the published price** (on `/pricing/`), and **100% credits toward Team LFE** if the
+   CEO proceeds. The `/elfs/` page leads with the experience and routes to "book with James"; a
+   comped session simply waives the published fee.
 
 3. **Team LFE — scoped privately, quote not call.** No fee on the page. A request returns a scoped
    proposal with a price, fast. Remote simulation + Zoom debrief included; in-person debrief is a
@@ -126,9 +135,9 @@ automatically, so we don't take money for something we can't fulfill on demand. 
 5. **Attribution**: the booking fires `generate_lead` and creates/updates the HubSpot contact, so an
    ELFE request is measurable even while it's founder-delivered.
 
-**Stage 2 (deferred, not dropped):** once ELFE can be delivered on demand, add the paid path at the
-$3,000 anchor — a private checkout link, still no public price. The purchasable foothold is the
-destination; the concierge launch is how we get there without overpromising delivery.
+**Stage 2 (deferred, not dropped):** once ELFE can be delivered on demand, add a real checkout at
+the published $3,000 so a CEO can buy without waiting for a call. The concierge launch is how we get
+there now, without overpromising delivery.
 
 ---
 
@@ -161,15 +170,19 @@ destination; the concierge launch is how we get there without overpromising deli
 
 ## 7. Decisions — settled 2026-12-08
 
-- **No prices published on the site** (v2 decision, still holds).
-- **ELFE price:** **$3,000**, private anchor only — never on the page. May be comped at James's discretion.
+- **Pricing stays public.** The `/pricing/` transparency ladder is kept. *(Reverses the v2/v3 "no
+  prices" line.)*
+- **ELFE price:** **$3,000**, published (corrected from a live $7,500). May be comped at James's discretion.
 - **Payment rail:** **none for now.** ELFE is founder-delivered; the CTA books a live session with
-  James, not a checkout. *(Stage 2: add payment at the $3,000 anchor once delivery is automated.)*
-- **ELFE → Team LFE credit:** **100%.**
+  James, not a checkout. *(Stage 2: add a real checkout at $3,000 once delivery is automated.)*
+- **ELFE → Team LFE credit:** **100%** (other ladder steps unchanged; the blanket "every paid step
+  credits 50%" copy was softened to "credits toward the next" so it stops contradicting ELFE's 100%).
 - **Debrief delivery:** **ELFE** — James, live over video (a call). **Team LFE** — live Zoom debrief
   included, **in-person = premium add-on.**
 
-Build-ready. What remains is the ELFE/Team LFE page reframe in §6, not more decisions.
+Shipped: `/elfs/` + `/teams/team-lfs/` reframe, new `/book-elfe/`, OfferCatalog add, and the
+site-wide $3,000 / 100% reconciliation. Remaining: James creates a dedicated longer ELFE meeting
+type in HubSpot and swaps `BOOKING_URL_ELFE`; Stage-2 checkout later.
 
 ---
 
@@ -183,3 +196,8 @@ offerings buyable but not priced. Revised §2, §4, §5, §6, §7.*
 (founder-delivered live over video, may be comped), "book a session with James" CTA, 100% credit to
 Team LFE; Team LFE Zoom debrief included with in-person as a premium add-on. ELFE reframed from
 automated checkout to concierge v1, with the paid path deferred to Stage 2. Revised header, §2–§7.*
+*v4 (2026-12-08) — correction + build. Found the pre-existing public /pricing/ ladder the earlier
+versions missed; the v2/v3 "no published prices" decision is reversed — pricing stays public. ELFE
+corrected to $3,000 (from a live $7,500), 100% credit, reconciled site-wide; blanket "credits 50%"
+softened to "credits toward the next". Shipped the concierge ELFE build (/elfs/, /teams/team-lfs/,
+/book-elfe/, OfferCatalog). Corrected §1, §2, §4, §7.*
