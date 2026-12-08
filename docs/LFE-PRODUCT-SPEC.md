@@ -43,11 +43,16 @@ can be bought.
 
 One cheap, de-risked thing a CEO buys alone, that earns the right to the expensive thing.
 
-| Tier | What it is | Who buys | Delivery | Price (recommended) | Role |
+| Tier | What it is | Who buys | Delivery | Price (private target — never published) | Role |
 |---|---|---|---|---|---|
 | **ELFE** | Solo ~30-min leadership failure simulation for the CEO + live debrief + written report | CEO, alone, no committee | Remote, from their desk | **$2,500–$3,500 flat** | **The foothold. The thing you buy.** |
 | **Team LFE** | Live instrumented simulation, up to 8 execs + individual/team reports + FlagScore baseline + 30-day commitments | CEO buys for the team | Remote simulation, **in-person debrief** | **$25k–$35k fixed** | The core experience |
 | **Interventions** | Single Discipline Sprint (90-day) or Performance Partnership (12-mo) | Earned by the read | Engagement | $75k–$500k+ | The expand |
+
+> **Pricing is private, by decision (2026-12-08).** None of these numbers go on the site —
+> publishing them cheapens a high-end service and invites comparison-shopping. They are internal
+> targets, revealed to a buyer privately. What stays public is that these are *purchasable*, not
+> what they cost.
 
 The foothold is **ELFE**, and the single most important change in this spec is making ELFE a
 real transaction. Everything else is a quality pass on products that already have good pages.
@@ -96,19 +101,23 @@ Today: `Request your ELFE` → `/book/` → free call. **Target: a real buy.**
      stitch has to be built.
    - *Recommendation: HubSpot payment link for v1.* Ship the transaction, optimize fees later.
 
-2. **ELFE becomes buy-now.** Price on the page, a **"Buy ELFE — $X"** button → payment →
-   automatic scheduling (post-purchase redirect to the HubSpot meeting link for the debrief) →
-   simulation access + report. The "no sales call required" promise finally becomes true.
+2. **ELFE becomes buy-now — without a price on the page.** The page carries **no number**. The CTA
+   ("Request your ELFE" / "Begin your ELFE") returns a **private checkout + scheduling link the same
+   day** — priced there, not on the page — so the buyer pays and books in one step, no discovery
+   call. The "no sales call required" promise finally becomes true, and the page keeps its
+   by-request, exclusive feel. *This one-step paid path is the non-negotiable: skipping the price is
+   fine, skipping the transaction rebuilds the zero-leads trap.*
 
-3. **Team LFE becomes orderable, not "contact us."** State a **fixed starting fee** and let the CEO
-   either pay a deposit online or place a scoped order. Even just publishing the fixed number is a
-   step-change from "book a call to find out."
+3. **Team LFE stays scoped privately — but the next step is a quote, not a call.** No fee on the
+   page. A request returns a scoped proposal **with a price**, fast, rather than routing to an
+   open-ended discovery call. Premium and bespoke, but still moving money, not just meetings.
 
-4. **Schema catches up** (direct GEO win): add `priceSpecification` to the ELFE and Team LFE
-   `Offer` nodes, and **add ELFE to the `OfferCatalog`** (it's missing today). Right now the only
-   priced thing an AI engine can see from us is a $0 call. Publishing real, purchasable prices in
-   structured data is how we start showing up on the commercial-intent prompts we're at 0% on —
-   the engines can finally describe us as a provider with a buyable offering, not just a cited source.
+4. **Schema catches up — purchasable, not priced** (the GEO hedge): **add ELFE to the `OfferCatalog`**
+   (it's missing today) and mark ELFE and Team LFE as buyable offerings, **without a hard price** —
+   no `priceSpecification` number, at most a soft range if useful. The signal we keep is "this is a
+   provider you can actually buy from," which is the commercial-intent coverage we're at 0% on. The
+   signal we knowingly give up is answering "what does it cost" prompts — the accepted cost of
+   keeping price private.
 
 5. **Attribution fires on purchase**: `generate_lead` + a `purchase` GA event, HubSpot deal
    auto-created, so for the first time a belegendary.org sale is measurable end to end.
@@ -117,7 +126,7 @@ Today: `Request your ELFE` → `/book/` → free call. **Target: a real buy.**
 
 ## 5. Positioning
 
-- **Promise (one line):** *Find out how you actually lead when it's hard — this week, from your desk. $X.*
+- **Promise (one line):** *Find out how you actually lead when it's hard — this week, from your desk.*
 - **Frame:** experience, not assessment; evidence, not opinion; a thing you do, not a call you take.
 - **The hook that already works** (keep it): *you can't rebuild a discipline you can't see yourself
   losing* — and ELFE is the cheapest way to see it.
@@ -135,31 +144,38 @@ Ordered. Items 1–2 are shippable now; 3–5 depend on James's decisions in §7
    copy-pasted from Team LFE and wrong; ELFE is ~30 min solo. Contradicts every other line on the page. *(No decision needed — this is just wrong.)*
 2. **Make the "no sales call" promise honest.** Decide whether ELFE's primary CTA is buy-now
    (needs the rail) or stays a request; until the rail ships, soften the contradiction.
-3. **ELFE → buy-now**: price on page, payment button, post-purchase scheduling, `priceSpecification`
-   in the Service schema, add to `OfferCatalog`.
-4. **Team LFE → fixed fee + orderable**; invert the copy to remote-default / in-person debrief;
-   drop the "offsite" framing; add `priceSpecification`.
+3. **ELFE → private buy-now**: no price on page; the CTA returns a private checkout + scheduling
+   link; post-purchase scheduling; add ELFE to `OfferCatalog` as a buyable Service (no hard price).
+4. **Team LFE → remote-default, in-person debrief**: invert the copy, drop the "offsite" framing;
+   next step is a private scoped quote, not a published fee; mark buyable in schema (no hard price).
 5. **Payment rail** wired (HubSpot payment link recommended) + purchase attribution events.
 
 ---
 
 ## 7. Decisions that are yours, James
 
-I've put a recommendation on each — but these set the numbers and the plumbing, so they're your call,
-not mine to assume:
+**Settled 2026-12-08:** no prices published on the site. ELFE stays purchasable via a private
+checkout link; Team LFE + interventions scoped privately. Schema marks offerings as buyable without
+a hard number.
 
-- **ELFE price** — rec. $2,500–$3,500 flat.
-- **Team LFE price** — rec. $25k–$35k fixed (published, not "contact us").
+Still open — these set the (private) numbers and the plumbing:
+
+- **ELFE price** *(private — the buyer sees it, the page never does)* — rec. $2,500–$3,500 flat.
 - **Payment rail** — rec. HubSpot payment link for v1 (attribution > fees).
-- **ELFE→Team LFE credit** — currently 50%. Keep at 50%, or go to 100% to make the ladder
-  frictionless? Rec. keep 50% for v1, test 100% as a promo.
+- **ELFE→Team LFE credit** — currently 50%. Keep 50%, or go 100% to make the ladder frictionless?
+  Rec. keep 50% for v1, test 100% as a promo.
 - **Debrief delivery** — ELFE live video; Team LFE in person required, or in-person optional at a premium?
-- **Team LFE buy model** — full fixed fee up front, or deposit-then-scope?
 
-Once you call the price and the rail, items 3–5 above are a straight build — probably one session
-to ship ELFE as a true buy-now product.
+*(Team LFE pricing and buy-model are no longer page decisions — handled privately per deal.)*
+
+Once you call the **ELFE number and the rail**, shipping ELFE as a private buy-now product is
+about one session's build.
 
 ---
 
-*Changelog: v1 (2026-11-24) — initial spec. Grounded in the live ELFE (`/elfs/`), Team LFE
-(`/teams/team-lfs/`), and `OfferCatalog` schema as of the LFS→LFE rename (commit 8ed0a77).*
+*Changelog:*
+*v1 (2026-11-24) — initial spec, grounded in the live ELFE (`/elfs/`), Team LFE (`/teams/team-lfs/`),
+and `OfferCatalog` schema as of the LFS→LFE rename (commit 8ed0a77).*
+*v2 (2026-12-08) — pricing decision: no published prices anywhere; purchasable with price revealed
+privately (ELFE via a private checkout link, Team LFE via a private scoped quote). Schema marks
+offerings buyable but not priced. Revised §2, §4, §5, §6, §7.*
