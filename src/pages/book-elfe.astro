@@ -1,0 +1,95 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteHeader from '../components/SiteHeader.astro';
+import SiteFooter from '../components/SiteFooter.astro';
+import { BOOKING_URL_ELFE, SLUGS, CONTACT_EMAIL, GA_MEASUREMENT_ID } from '../lib/site';
+
+const title = 'Book your ELFE with James | Be Legendary';
+const description =
+  'Book your Executive Leadership Failure Experience — James runs the ~30-minute leadership failure simulation with you live, debriefs you on video, and leaves you a written report. The low-risk way to feel the diagnostic before the team.';
+
+// Scheduler embed (like /book/) — no unique crawlable body beyond the promise,
+// and we don't want a second scheduler page competing with /elfs/ in the index.
+---
+<BaseLayout title={title} description={description} path={SLUGS.bookElfe} noindex={true}>
+  <SiteHeader audience="teams" logoHref="/" />
+
+  <main style="max-width:1040px;margin:0 auto;padding:56px 32px 40px;">
+    <div class="bl-grid-collapse" style="display:grid;grid-template-columns:0.82fr 1.18fr;gap:44px;align-items:start;">
+      <!-- LEFT: the promise + what to expect -->
+      <div>
+        <p style="display:inline-flex;align-items:center;gap:9px;font-size:12.5px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#D98A5E;margin-bottom:18px;">
+          <span style="width:7px;height:7px;border-radius:50%;background:#C04A26;display:inline-block;"></span>ELFE · run live with James
+        </p>
+        <h1 style="font-family:'Newsreader',serif;font-weight:500;font-size:clamp(32px,4.6vw,50px);line-height:1.03;letter-spacing:-0.02em;color:#FBF8F1;">James personally runs <span style="font-style:italic;color:#E0744A;">your ELFE.</span></h1>
+        <p style="margin-top:20px;font-size:17.5px;line-height:1.6;color:rgba(244,240,231,0.82);">Pick a time below. James takes you through the <strong style="color:#F4F0E7;">Executive Leadership Failure Experience</strong> himself &mdash; a live <a href={SLUGS.whatIsLeadershipSimulation} style="color:#D98A5E;">leadership failure simulation</a> under real pressure &mdash; then debriefs you on video and leaves you a written report. This <strong style="color:#F4F0E7;">is</strong> the experience, not a sales call.</p>
+
+        <div style="margin-top:28px;background:#1B1810;border:1px solid rgba(244,240,231,0.12);border-radius:16px;padding:24px 26px;">
+          <p style="font-size:12px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:#E0744A;margin-bottom:14px;">What to expect</p>
+          <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:13px;">
+            <li style="display:flex;gap:12px;"><span style="flex:none;font-family:'Newsreader',serif;color:#C04A26;font-size:17px;line-height:1.3;">1</span><span style="font-size:15px;line-height:1.55;color:rgba(244,240,231,0.8);">The ~30-minute simulation &mdash; you make the calls, in real time, under real pressure.</span></li>
+            <li style="display:flex;gap:12px;"><span style="flex:none;font-family:'Newsreader',serif;color:#C04A26;font-size:17px;line-height:1.3;">2</span><span style="font-size:15px;line-height:1.55;color:rgba(244,240,231,0.8);">A live debrief with James over video &mdash; where you reached for comfort over truth, and why.</span></li>
+            <li style="display:flex;gap:12px;"><span style="flex:none;font-family:'Newsreader',serif;color:#C04A26;font-size:17px;line-height:1.3;">3</span><span style="font-size:15px;line-height:1.55;color:rgba(244,240,231,0.8);">A written report you keep &mdash; mapped to the five components of the Flag Model&trade;.</span></li>
+          </ul>
+          <p style="margin-top:16px;padding-top:16px;border-top:1px solid rgba(244,240,231,0.1);font-size:14px;line-height:1.55;color:rgba(244,240,231,0.66);">If you go on to run it with your team, <strong style="color:#F4F0E7;">100% of your ELFE credits toward the Team LFE</strong> &mdash; the test drive is never wasted.</p>
+        </div>
+
+        <p style="margin-top:20px;font-size:13.5px;line-height:1.5;color:rgba(244,240,231,0.55);">Prefer to write first? <a href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('ELFE — a question first')}`} style="color:#D98A5E;">Email us a question</a> and we'll point you to the right next step.</p>
+      </div>
+
+      <!-- RIGHT: the scheduler -->
+      <div>
+        <div style="background:#FBF8F1;border-radius:16px;padding:8px;box-shadow:0 30px 70px -34px rgba(0,0,0,0.6);">
+          <iframe
+            id="bl-scheduler"
+            data-src={`${BOOKING_URL_ELFE}?embed=true`}
+            title="Book your ELFE with James Carter"
+            loading="lazy"
+            style="width:100%;min-height:720px;border:0;border-radius:10px;display:block;"
+          ></iframe>
+        </div>
+        <p style="margin-top:14px;text-align:center;font-size:13.5px;color:rgba(244,240,231,0.55);">Calendar not loading? <a href={BOOKING_URL_ELFE} target="_blank" rel="noopener" style="color:#D98A5E;">Open the scheduler in a new tab &rarr;</a></p>
+      </div>
+    </div>
+  </main>
+
+  <SiteFooter audience="teams" variant="slim" maxWidth={1040} note="© 2026 Be Legendary · ELFE — run live with James." />
+
+  <!-- Carry the GA4 client_id / session_id into the HubSpot Meetings scheduler so
+       an ELFE booking (a real lead) can be attributed in GA4. HubSpot ignores
+       unknown URL params, so this is harmless until the meeting form has the
+       ga_client_id field; it never blocks the scheduler from loading. -->
+  <script is:inline define:vars={{ GA_ID: GA_MEASUREMENT_ID }}>
+    (function () {
+      var iframe = document.getElementById('bl-scheduler');
+      if (!iframe) return;
+      var base = iframe.getAttribute('data-src');
+      var done = false;
+      function load() {
+        if (done) return; done = true;
+        var url = base;
+        try {
+          var ga = (window.blGetGaIds && window.blGetGaIds()) || {};
+          var qs = [];
+          if (ga.client_id) qs.push('ga_client_id=' + encodeURIComponent(ga.client_id));
+          if (ga.session_id) qs.push('ga_session_id=' + encodeURIComponent(ga.session_id));
+          if (qs.length) url += (url.indexOf('?') === -1 ? '?' : '&') + qs.join('&');
+        } catch (e) {}
+        iframe.src = url;
+      }
+      var ga0 = (window.blGetGaIds && window.blGetGaIds()) || {};
+      if (ga0.client_id) { load(); return; }
+      try {
+        var s = document.createElement('script'); s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+        document.head.appendChild(s);
+      } catch (e) {}
+      var tries = 0;
+      var t = setInterval(function () {
+        tries++;
+        var ga = (window.blGetGaIds && window.blGetGaIds()) || {};
+        if (ga.client_id || tries >= 10) { clearInterval(t); load(); }
+      }, 150);
+    })();
+  </script>
+</BaseLayout>

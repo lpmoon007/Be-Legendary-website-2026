@@ -13,6 +13,12 @@ export const CTA_LABEL = 'Book a free 15-minute call';
 // Organization contactPoint in schema).
 export const BOOKING_URL = 'https://meetings-na2.hubspot.com/jcarter28';
 
+// Dedicated scheduler for the ELFE session — James runs the simulation and
+// debrief live over video, so it needs a longer slot than the 15-minute
+// Calibration Call. Scaffolded to the same calendar for now; SWAP this for the
+// dedicated ELFE meeting link once that longer meeting type exists in HubSpot.
+export const BOOKING_URL_ELFE = 'https://meetings-na2.hubspot.com/jcarter28';
+
 // The live LFE demo — an interactive sample profile on a separate site
 // (demo.belegendary.org) with a completely different nav, so every link to it
 // must open in a new tab (target="_blank" rel="noopener").
@@ -91,6 +97,7 @@ export const SLUGS = {
   howWeWorkTogether: '/how-we-work-together/',
   pricing: '/pricing/',
   elfs: '/elfs/',
+  bookElfe: '/book-elfe/',
   glossary: '/glossary/',
   resources: '/resources/',
   fieldNotes: '/field-notes/',
@@ -299,6 +306,7 @@ export const OFFER_CATALOG = {
   url: `${SITE_URL}${SLUGS.pricing}`,
   itemListElement: [
     { '@type': 'Offer', category: 'Diagnostic', priceSpecification: { '@type': 'PriceSpecification', price: 0, priceCurrency: 'USD' }, itemOffered: { '@type': 'Service', name: 'Calibration Call', serviceType: 'Executive-team fit call', url: `${SITE_URL}${CTA_URL}`, provider: { '@id': ORG_ID }, description: 'A free 15-minute call to name your team’s first break point. A calibration, not a pitch.' } },
+    { '@type': 'Offer', category: 'Diagnostic', itemOffered: { '@type': 'Service', name: 'ELFE — Executive Leadership Failure Experience', serviceType: 'Executive diagnostic simulation', url: `${SITE_URL}${SLUGS.elfs}`, provider: { '@id': ORG_ID }, description: 'A solo, roughly 30-minute leadership failure simulation for the CEO, run live by the founder with a debrief and a written report. The low-risk way to experience the Flag Model diagnostic before the full executive team.' } },
     { '@type': 'Offer', category: 'Diagnostic', itemOffered: { '@type': 'Service', name: 'Team LFE — Leadership Failure Experience', serviceType: 'Executive-team diagnostic simulation', url: `${SITE_URL}${SLUGS.teamLfs}`, provider: { '@id': ORG_ID }, description: 'A live, instrumented behavioral read that shows exactly where an executive team breaks, with a FlagScore baseline.' } },
     { '@type': 'Offer', category: 'Diagnostic', itemOffered: { '@type': 'Service', name: 'Executive Team Diagnostic', serviceType: 'Executive team diagnostic', url: `${SITE_URL}${SLUGS.diagnostic}`, provider: { '@id': ORG_ID }, description: 'A structured outside read on how an executive team decides, disagrees and follows through: CEO and executive interviews, a live leadership meeting observed, and an analysis with a cost estimate and a clear go or no-go recommendation.' } },
     { '@type': 'Offer', category: 'For Leaders', itemOffered: { '@type': 'Service', name: 'For Leaders — Mindset development', serviceType: 'Leadership development program', url: `${SITE_URL}${SLUGS.leaders}`, provider: { '@id': ORG_ID }, description: 'The individual-leader track: Mindset Workouts and Your 30-Day Challenge that turn the legendary mindset into daily reps.' } },
