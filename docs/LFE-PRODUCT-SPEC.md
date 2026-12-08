@@ -1,10 +1,10 @@
 # The Leadership Failure Experience as a purchasable product
 
-**Spec v1 · 2026-11-24 · James Carter / Be Legendary**
+**Spec v3 · 2026-12-08 · James Carter / Be Legendary**
 
-A product specification for turning the Leadership Failure Experience (LFE) from a
-page that funnels to a free call into something a convinced CEO can actually **buy** —
-this week, from their desk, without a sales conversation.
+A product specification for turning the Leadership Failure Experience (LFE) from a page that
+funnels every visitor to the same generic free call into a concrete, founder-delivered experience a
+CEO can say yes to — launching concierge now, with a private paid path as Stage 2.
 
 > Naming is settled: **Leadership Failure Experience** is the brand (LFE / ELFE / Team LFE);
 > *leadership failure simulation* stays as the SEO/GEO search term. This spec is about the
@@ -45,8 +45,8 @@ One cheap, de-risked thing a CEO buys alone, that earns the right to the expensi
 
 | Tier | What it is | Who buys | Delivery | Price (private target — never published) | Role |
 |---|---|---|---|---|---|
-| **ELFE** | Solo ~30-min leadership failure simulation for the CEO + live debrief + written report | CEO, alone, no committee | Remote, from their desk | **$2,500–$3,500 flat** | **The foothold. The thing you buy.** |
-| **Team LFE** | Live instrumented simulation, up to 8 execs + individual/team reports + FlagScore baseline + 30-day commitments | CEO buys for the team | Remote simulation, **in-person debrief** | **$25k–$35k fixed** | The core experience |
+| **ELFE** | Solo ~30-min leadership failure simulation for the CEO + live debrief + written report | CEO, alone, no committee | **James, live over video** (concierge v1) | **$3,000** (private anchor; may be comped) | **The foothold** |
+| **Team LFE** | Live instrumented simulation, up to 8 execs + individual/team reports + FlagScore baseline + 30-day commitments | CEO buys for the team | Remote sim + **Zoom debrief included** (in-person = premium add-on) | **$25k–$35k** (private target) | The core experience |
 | **Interventions** | Single Discipline Sprint (90-day) or Performance Partnership (12-mo) | Earned by the read | Engagement | $75k–$500k+ | The expand |
 
 > **Pricing is private, by decision (2026-12-08).** None of these numbers go on the site —
@@ -61,7 +61,7 @@ Why ELFE is the wedge:
 - **A CEO can approve it alone.** $3k is signature authority, not procurement. No board, no budget cycle.
 - **It's the lowest-risk way to feel the work** — on themselves, before risking the team's time. The page already argues this well; it just has nothing to buy at the end.
 - **It converts trust into money.** The GEO citations create belief; ELFE is the first priced thing that belief can act on.
-- **The written report is the upsell engine.** A CEO who just watched themselves choose comfort over truth, in a document they keep, is pre-sold on running it for the team. ELFE fee credits toward Team LFE closes the loop.
+- **The written report is the upsell engine.** A CEO who just watched themselves choose comfort over truth, in a document they keep, is pre-sold on running it for the team. **100% of the ELFE fee credits toward Team LFE** — the test drive is never wasted spend.
 
 ---
 
@@ -73,8 +73,9 @@ This is the delivery model that makes the economics and the positioning work at 
 to, runs this week. That's the cost lever that lets ELFE be priced as a product instead of a bespoke
 engagement.
 
-**The debrief is where the "experience" actually lives** — live and human. For ELFE, a live video
-debrief; for Team LFE, **in person**. This is the deliberate split:
+**The debrief is where the "experience" actually lives** — live and human, never a PDF. For ELFE,
+**James runs and debriefs it live over video** — a call, not an automated report. For Team LFE, a
+**live Zoom debrief is included**, with **in-person as a premium add-on**. This is the deliberate split:
 
 - *Simulation* sounds like a game you play alone on a screen. Fine — that's literally the cheap part.
 - *Experience* is the visceral, emotional, growth-shaped thing — and that's carried by a person
@@ -85,42 +86,49 @@ debrief; for Team LFE, **in person**. This is the deliberate split:
 calendars, a room, a quarter's planning) and the biggest mis-frame (this is not a retreat activity).
 The copy should say, in effect: *run it from your desk this week; we debrief you live.* Team LFE's
 current page still says *"runs at your offsite or virtually"* — that line gets inverted: remote by
-default, debrief in person.
+default, **live Zoom debrief included, in-person available as a premium add-on**.
 
 ---
 
-## 4. What makes it purchasable — the transaction (the central change)
+## 4. What makes it move — the next step (the central change)
 
-Today: `Request your ELFE` → `/book/` → free call. **Target: a real buy.**
+Today: `Request your ELFE` → `/book/` → generic free call. Nothing delivered, nothing bought.
 
-1. **Pick a payment rail.** Two options:
-   - **HubSpot Payments / payment link** — keeps the money in the same stack as the CRM
-     (portal 20276071), so the purchase, the contact, and GA attribution all line up automatically.
-     Recommended, because attribution is the thing we've been fighting.
-   - **Stripe Checkout / payment link** — lower fees, more flexible, but the purchase→contact
-     stitch has to be built.
-   - *Recommendation: HubSpot payment link for v1.* Ship the transaction, optimize fees later.
+**Decision (2026-12-08): no payment rail yet.** Be Legendary isn't set up to deliver ELFE
+automatically, so we don't take money for something we can't fulfill on demand. ELFE launches as a
+**founder-delivered, concierge experience** — a deliberate, trust-first stage, not a compromise.
 
-2. **ELFE becomes buy-now — without a price on the page.** The page carries **no number**. The CTA
-   ("Request your ELFE" / "Begin your ELFE") returns a **private checkout + scheduling link the same
-   day** — priced there, not on the page — so the buyer pays and books in one step, no discovery
-   call. The "no sales call required" promise finally becomes true, and the page keeps its
-   by-request, exclusive feel. *This one-step paid path is the non-negotiable: skipping the price is
-   fine, skipping the transaction rebuilds the zero-leads trap.*
+1. **ELFE v1 = book a live session with James.** The CTA doesn't request a product or open a
+   checkout — it books **your ELFE session with James**: a live, founder-run simulation and debrief
+   over video. The booked meeting *is* the delivery, not a gate in front of it. It **may be comped**
+   at James's discretion — founder-delivered and possibly free is the strongest trust play we have,
+   and squarely consistent with the trust-first philosophy.
 
-3. **Team LFE stays scoped privately — but the next step is a quote, not a call.** No fee on the
-   page. A request returns a scoped proposal **with a price**, fast, rather than routing to an
-   open-ended discovery call. Premium and bespoke, but still moving money, not just meetings.
+   > **The one risk to manage.** This routes ELFE back to "book a meeting" — which is what converted
+   > nobody before. The thing that makes it different is the *framing*: the booking must read as
+   > **"James personally runs your ELFE"** — a concrete, high-value, founder-delivered experience —
+   > **not** a generic "calibration call" or "discovery call." Same button destination, a completely
+   > different promise. If it reads like another free call, it will perform like one.
 
-4. **Schema catches up — purchasable, not priced** (the GEO hedge): **add ELFE to the `OfferCatalog`**
-   (it's missing today) and mark ELFE and Team LFE as buyable offerings, **without a hard price** —
-   no `priceSpecification` number, at most a soft range if useful. The signal we keep is "this is a
-   provider you can actually buy from," which is the commercial-intent coverage we're at 0% on. The
-   signal we knowingly give up is answering "what does it cost" prompts — the accepted cost of
-   keeping price private.
+2. **$3,000 is the private anchor.** It never appears on the page. James references it live when it
+   fits, and **100% of it credits toward Team LFE** if the CEO proceeds. For a comped session the
+   anchor still sets the value of what was given.
 
-5. **Attribution fires on purchase**: `generate_lead` + a `purchase` GA event, HubSpot deal
-   auto-created, so for the first time a belegendary.org sale is measurable end to end.
+3. **Team LFE — scoped privately, quote not call.** No fee on the page. A request returns a scoped
+   proposal with a price, fast. Remote simulation + Zoom debrief included; in-person debrief is a
+   premium add-on.
+
+4. **Schema — purchasable, not priced** (the GEO hedge): **add ELFE to the `OfferCatalog`** (missing
+   today) and mark ELFE and Team LFE as buyable offerings **without a hard price**. Keeps the
+   "provider you can actually buy from" signal (the commercial-intent coverage we're at 0% on); we
+   knowingly skip the "what does it cost" prompts.
+
+5. **Attribution**: the booking fires `generate_lead` and creates/updates the HubSpot contact, so an
+   ELFE request is measurable even while it's founder-delivered.
+
+**Stage 2 (deferred, not dropped):** once ELFE can be delivered on demand, add the paid path at the
+$3,000 anchor — a private checkout link, still no public price. The purchasable foothold is the
+destination; the concierge launch is how we get there without overpromising delivery.
 
 ---
 
@@ -131,45 +139,37 @@ Today: `Request your ELFE` → `/book/` → free call. **Target: a real buy.**
 - **The hook that already works** (keep it): *you can't rebuild a discipline you can't see yourself
   losing* — and ELFE is the cheapest way to see it.
 - **The ladder is the pitch:** feel it on yourself (ELFE) → see it in your team (Team LFE) → fix the
-  fault line it exposes (intervention). Each step earns the next; the first step costs less than a
-  flight.
+  fault line it exposes (intervention). Each step earns the next; the first step is the lowest-risk
+  thing a CEO can say yes to.
 
 ---
 
 ## 6. Implementation backlog (what actually changes on the site)
 
-Ordered. Items 1–2 are shippable now; 3–5 depend on James's decisions in §7.
-
-1. **Fix the live bug.** ELFE page, "What actually happens" section, says **"About ninety minutes"** —
-   copy-pasted from Team LFE and wrong; ELFE is ~30 min solo. Contradicts every other line on the page. *(No decision needed — this is just wrong.)*
-2. **Make the "no sales call" promise honest.** Decide whether ELFE's primary CTA is buy-now
-   (needs the rail) or stays a request; until the rail ships, soften the contradiction.
-3. **ELFE → private buy-now**: no price on page; the CTA returns a private checkout + scheduling
-   link; post-purchase scheduling; add ELFE to `OfferCatalog` as a buyable Service (no hard price).
-4. **Team LFE → remote-default, in-person debrief**: invert the copy, drop the "offsite" framing;
-   next step is a private scoped quote, not a published fee; mark buyable in schema (no hard price).
-5. **Payment rail** wired (HubSpot payment link recommended) + purchase attribution events.
+1. **Fix the live bug.** ✅ Done (commit 4f1a90c) — ELFE now reads ~30 minutes, not ninety.
+2. **Reframe the ELFE CTA to "Book your ELFE with James."** Replace "Request your ELFE" and the
+   generic `/book/` call destination with a booking framed as the founder-delivered experience; make
+   the surrounding copy say James runs it live over video. Remove the now-false "no sales call
+   required" line — the session with James *is* the experience, not a sales call, so say that.
+3. **Add ELFE to the `OfferCatalog`** as a buyable Service (no hard price).
+4. **Team LFE copy**: invert "offsite or virtually" → remote by default, live Zoom debrief included,
+   in-person as a premium add-on.
+5. **Attribution**: the booking fires `generate_lead` + HubSpot contact.
+6. **Stage 2 (later):** payment at the $3,000 anchor once fulfillment is automated.
 
 ---
 
-## 7. Decisions that are yours, James
+## 7. Decisions — settled 2026-12-08
 
-**Settled 2026-12-08:** no prices published on the site. ELFE stays purchasable via a private
-checkout link; Team LFE + interventions scoped privately. Schema marks offerings as buyable without
-a hard number.
+- **No prices published on the site** (v2 decision, still holds).
+- **ELFE price:** **$3,000**, private anchor only — never on the page. May be comped at James's discretion.
+- **Payment rail:** **none for now.** ELFE is founder-delivered; the CTA books a live session with
+  James, not a checkout. *(Stage 2: add payment at the $3,000 anchor once delivery is automated.)*
+- **ELFE → Team LFE credit:** **100%.**
+- **Debrief delivery:** **ELFE** — James, live over video (a call). **Team LFE** — live Zoom debrief
+  included, **in-person = premium add-on.**
 
-Still open — these set the (private) numbers and the plumbing:
-
-- **ELFE price** *(private — the buyer sees it, the page never does)* — rec. $2,500–$3,500 flat.
-- **Payment rail** — rec. HubSpot payment link for v1 (attribution > fees).
-- **ELFE→Team LFE credit** — currently 50%. Keep 50%, or go 100% to make the ladder frictionless?
-  Rec. keep 50% for v1, test 100% as a promo.
-- **Debrief delivery** — ELFE live video; Team LFE in person required, or in-person optional at a premium?
-
-*(Team LFE pricing and buy-model are no longer page decisions — handled privately per deal.)*
-
-Once you call the **ELFE number and the rail**, shipping ELFE as a private buy-now product is
-about one session's build.
+Build-ready. What remains is the ELFE/Team LFE page reframe in §6, not more decisions.
 
 ---
 
@@ -179,3 +179,7 @@ and `OfferCatalog` schema as of the LFS→LFE rename (commit 8ed0a77).*
 *v2 (2026-12-08) — pricing decision: no published prices anywhere; purchasable with price revealed
 privately (ELFE via a private checkout link, Team LFE via a private scoped quote). Schema marks
 offerings buyable but not priced. Revised §2, §4, §5, §6, §7.*
+*v3 (2026-12-08) — delivery decisions locked: ELFE $3,000 private anchor, NO payment rail
+(founder-delivered live over video, may be comped), "book a session with James" CTA, 100% credit to
+Team LFE; Team LFE Zoom debrief included with in-person as a premium add-on. ELFE reframed from
+automated checkout to concierge v1, with the paid path deferred to Stage 2. Revised header, §2–§7.*
