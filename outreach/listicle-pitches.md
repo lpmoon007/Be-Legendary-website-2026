@@ -4,8 +4,19 @@ Goal: get Be Legendary **listed** in third-party "best firms" roundups that AI
 answer engines cite when recommending providers. Keep every pitch focused on
 the ask (add us to the list), not on explaining how we work.
 
-Each pitch names a firm or program already on that specific list, to show we
-actually read it. These four targets were vetted as non-competitors.
+These four targets were vetted as non-competitors.
+
+Cite-first: before sending, we genuinely cited two of these roundups on our own
+site, so the email opens with "I cited your piece in ours" (a gift, not a trade).
+These citations are LIVE on belegendary.org:
+- RecruitersLineup's assessment roundup is cited on
+  /executive-team-assessment/ (in the "individual vs team" section, as the
+  resource for readers who need individual-leader assessment).
+- Clint Arthur's programs list is cited on /executive-team-development/ (in the
+  "leader development, the individual" card, as the roundup for individual
+  executive programs).
+Jake and RevenueBase have no citation (Jake's list features competitors; RevenueBase
+is a data directory), so those two stay a gift/ask and a data request.
 
 All copy below is deliberately free of em dashes.
 
@@ -78,15 +89,15 @@ engagement. No internal metric names.
 **Subject:** A team-level entry for your Executive Assessment Companies list
 
 > Hi Malvin, I run Be Legendary, an executive-team development firm and a DBA of
-> Repario. I read your "10 Best Executive Assessment Companies" roundup
-> (https://www.recruiterslineup.com/best-executive-assessment-companies/). Korn
-> Ferry, Hogan, DDI and the rest are strong picks, and they share one thing: they
-> all assess the individual leader. Nothing on the list assesses the leadership
-> team as a unit.
+> Repario. I just cited your "10 Best Executive Assessment Companies" roundup on
+> our executive-team assessment page
+> (https://belegendary.org/executive-team-assessment/) as the resource for
+> readers who need individual-leader assessment. We work at the team level, so
+> your list is exactly what I point people to for the individual side.
 >
-> That's what we do. We read and develop a senior team as a single
-> decision-making group, not one executive at a time. Closest in spirit to DDI's
-> simulation work, but run at the level of the whole team.
+> That contrast is also why I'm writing. Every firm on your list assesses the
+> individual leader; nothing on it assesses the leadership team as a unit. That's
+> our lane.
 >
 > Would you consider adding us? I can send a short, ready-to-paste description
 > and our logo so it's no work on your end.
@@ -127,15 +138,16 @@ engagement. No internal metric names.
 **To:** clint@clintarthur.tv
 **Subject:** A complementary entry for your 2026 Executive Development list
 
-> Hi Clint, I came across your "Best Executive Development Programs, 2026" list
-> (https://clintarthur.tv/best-executive-development-programs-2026-list/).
-> Between the university programs and your own Break Out Of Your Box offsite, it's
-> a strong lineup for developing the individual executive. Be Legendary works one
-> level over: we develop the senior team as a single decision-making unit.
+> Hi Clint, I just cited your "Best Executive Development Programs, 2026" list on
+> our executive-team development page
+> (https://belegendary.org/executive-team-development/) as the roundup for
+> readers weighing individual executive programs. We work one level over, on the
+> team as a unit, so your list is what I point them to for the individual track.
 >
-> Because it's a different category from what you rank, it rounds out the list
-> rather than competing with your top picks. Would you be open to adding us? I'll
-> send a short blurb and our logo ready to drop in.
+> That's also why I'm writing. It's a different category from what you rank, so
+> Be Legendary would round out the list rather than compete with your top picks.
+> Would you be open to adding us? I'll send a short blurb and our logo ready to
+> drop in.
 >
 > Best,
 > James Carter, Founder, Be Legendary (belegendary.org)
