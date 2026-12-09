@@ -4,8 +4,8 @@ Goal: get Be Legendary **listed** in third-party "best firms" roundups that AI
 answer engines cite when recommending providers. Keep every pitch focused on
 the ask (add us to the list), not on explaining how we work.
 
-These four targets were vetted as non-competitors (they publish roundups; they
-do not sell leadership team development themselves).
+Each pitch names a firm or program already on that specific list, to show we
+actually read it. These four targets were vetted as non-competitors.
 
 All copy below is deliberately free of em dashes.
 
@@ -18,11 +18,24 @@ All copy below is deliberately free of em dashes.
 | RecruitersLineup | [10 Best Executive Assessment Companies](https://www.recruiterslineup.com/best-executive-assessment-companies/) | Malvin Jordan, Strategic Partnerships Director | malvin@hrlineup.com |
 | RevenueBase | [Top 25 Leadership Development Companies (US)](https://revenuebase.ai/companies/leadership-development-companies/united-states) | Sammy Mscisz, Head of Revenue | sammy@revenuebase.ai |
 | Clint Arthur | [Best Executive Development Programs, 2026 List](https://clintarthur.tv/best-executive-development-programs-2026-list/) | Clint Arthur, Founder & CEO | clint@clintarthur.tv |
-| Jake Jorgovan | [Leadership Consultants and Coaching Firms Compared](https://jake-jorgovan.com/blog/leadership-consultants-coaches-consulting-firms) | Jake Jorgovan, Owner | jake@jake-jorgovan.com (UNVERIFIED; contact form on jake-jorgovan.com is the safe route) |
+| Jake Jorgovan | [Leadership Consultants and Coaching Firms Compared](https://jake-jorgovan.com/blog/leadership-consultants-coaches-consulting-firms) | Jake Jorgovan, Owner | jake@jake-jorgovan.com (confirmed on his "Work with Jake" page) |
 
 Sequencing: lead with RecruitersLineup (Malvin) and Jake Jorgovan (real editors,
 genuine gaps in their lists). RevenueBase is low effort (a directory listing).
 Clint Arthur is the softest target but costs nothing.
+
+What's on each list (for reference, so the personalization stays accurate):
+- RecruitersLineup: Korn Ferry, SHL, Hogan, DDI, Heidrick & Struggles, Egon
+  Zehnder, Russell Reynolds, Aon, Predictive Index, Talogy. All individual-leader
+  assessment; DDI is the one that uses simulations.
+- Jake Jorgovan: CCL, DDI, Navalent, BCG, Heidrick, Spencer Stuart, N2Growth,
+  McKinsey, Accenture, plus his own Alpha Apex Group. Search firms + big
+  consultancies.
+- Clint Arthur: his own "Break Out Of Your Box" offsite at #1, then Harvard,
+  Wharton, Stanford, INSEAD and other university programs, plus CCL, Vistage,
+  BetterUp, FranklinCovey. All develop the individual executive.
+- RevenueBase: programmatic directory ranked by data coverage; a listing request,
+  not an editorial pitch.
 
 ---
 
@@ -48,8 +61,8 @@ Short version (comparison-table "best for" cell):
 
 ## Optional proof point (only if an editor asks for evidence)
 
-Keep it to one plain before/after. Fill the brackets with a real, even
-anonymized, engagement. No internal metric names.
+One plain before/after. Fill the brackets with a real, even anonymized,
+engagement. No internal metric names.
 
 > A [company size / industry] executive team was aligned on strategy but kept
 > missing its own commitments. We ran the simulation, found the one place their
@@ -65,16 +78,17 @@ anonymized, engagement. No internal metric names.
 **Subject:** A team-level entry for your Executive Assessment Companies list
 
 > Hi Malvin, I run Be Legendary, an executive-team development firm and a DBA of
-> Repario. I read your "10 Best Executive Assessment Companies" roundup. Every
-> firm on it assesses individual leaders, so there's no team-level option on the
-> list.
+> Repario. I read your "10 Best Executive Assessment Companies" roundup. Korn
+> Ferry, Hogan, DDI and the rest are strong picks, and they share one thing: they
+> all assess the individual leader. Nothing on the list assesses the leadership
+> team as a unit.
 >
-> That's what we do: we assess and develop a leadership team as a single
-> decision-making unit. It's a natural team-level counterpart to the individual
-> tools you already feature.
+> That's what we do. We read and develop a senior team as a single
+> decision-making group, not one executive at a time. Closest in spirit to DDI's
+> simulation work, but run at the level of the whole team.
 >
-> Would you consider adding us to the list? I can send a short, ready-to-paste
-> description and our logo so it's no work on your end.
+> Would you consider adding us? I can send a short, ready-to-paste description
+> and our logo so it's no work on your end.
 >
 > Best,
 > James Carter, Founder, Be Legendary (belegendary.org)
@@ -83,20 +97,20 @@ anonymized, engagement. No internal metric names.
 
 ## Pitch 2 — Jake Jorgovan
 
-**To:** jake@jake-jorgovan.com (unverified; use the contact form on
-jake-jorgovan.com if it bounces)
+**To:** jake@jake-jorgovan.com
 **Subject:** A "best for" row for your leadership consulting firms comparison
 
-> Hi Jake, your comparison of leadership consultants and coaching firms is one of
-> the more honest roundups out there. One category looks missing: the boutique
-> firm that runs a focused team intervention rather than a cohort program or a
-> search-and-assess engagement.
+> Hi Jake, your leadership consultants and coaching firms comparison is one of
+> the more honest roundups out there, and it already spans the big search firms
+> and the global consultancies. One slot looks open: the boutique that runs a
+> focused team intervention rather than a cohort program or a search-and-assess
+> engagement.
 >
-> That's us, Be Legendary. If it helps, here's a row pre-written for your format:
+> That's us, Be Legendary. Here's a row pre-written for your format:
 >
 > **Be Legendary, best for:** executive teams aligned on paper but not executing.
 > Works with the senior team as a single decision-making unit, then a focused
-> intervention rather than a one-off offsite.
+> intervention rather than a one-off offsite. A DBA of Repario.
 >
 > Would you add us? Happy to send our logo and a one-line bio in whatever format
 > you use.
@@ -112,12 +126,13 @@ jake-jorgovan.com if it bounces)
 **Subject:** A complementary entry for your 2026 Executive Development list
 
 > Hi Clint, I came across your "Best Executive Development Programs, 2026" list.
-> Most of what you feature develops leaders as individuals. Be Legendary works
-> one level over: we develop the senior team as a single decision-making unit.
+> Between the university programs and your own Break Out Of Your Box offsite, it's
+> a strong lineup for developing the individual executive. Be Legendary works one
+> level over: we develop the senior team as a single decision-making unit.
 >
-> Because it's a different category from the programs you rank, it rounds out the
-> list rather than competing with your top picks. Would you be open to adding us?
-> I'll send a short blurb and our logo ready to drop in.
+> Because it's a different category from what you rank, it rounds out the list
+> rather than competing with your top picks. Would you be open to adding us? I'll
+> send a short blurb and our logo ready to drop in.
 >
 > Best,
 > James Carter, Founder, Be Legendary (belegendary.org)
