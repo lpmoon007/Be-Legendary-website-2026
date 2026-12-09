@@ -27,7 +27,7 @@ All copy below is deliberately free of em dashes.
 | Site | Target list | Contact | Email |
 |---|---|---|---|
 | RecruitersLineup | [10 Best Executive Assessment Companies](https://www.recruiterslineup.com/best-executive-assessment-companies/) | Malvin Jordan, Strategic Partnerships Director | malvin@hrlineup.com |
-| RevenueBase | [Top 25 Leadership Development Companies (US)](https://revenuebase.ai/companies/leadership-development-companies/united-states) | Sammy Mscisz, Head of Revenue | sammy@revenuebase.ai |
+| RevenueBase | [Top 25 Leadership Development Companies (US)](https://revenuebase.ai/companies/leadership-development-companies/united-states) | Zara Noor, National Sales & Marketing Director | zara.noor@revenuebase.ai (Cc sales@revenuebase.ai) [SENT] |
 | Clint Arthur | [Best Executive Development Programs, 2026 List](https://clintarthur.tv/best-executive-development-programs-2026-list/) | Clint Arthur, Founder & CEO | clint@clintarthur.tv |
 | Jake Jorgovan | [Leadership Consultants and Coaching Firms Compared](https://jake-jorgovan.com/blog/leadership-consultants-coaches-consulting-firms) | Jake Jorgovan, Owner | jake@jake-jorgovan.com (confirmed on his "Work with Jake" page) |
 
@@ -207,11 +207,19 @@ https://belegendary.org/assets/ldol-snail-terracotta.png.
 
 ## Pitch 4 — RevenueBase
 
-**To:** sammy@revenuebase.ai
+**To:** zara.noor@revenuebase.ai
+**Cc:** sales@revenuebase.ai
 **Subject:** Add Be Legendary (Repario) to your US Leadership Development directory
 
-> Hi Sammy, your "Top 25 Leadership Development Companies, United States"
-> directory
+Status: SENT. Originally addressed to Sammy Mscisz (Head of Revenue); her
+auto-reply said she is on maternity leave and pointed to sales@revenuebase.ai, so
+this went to Zara Noor (Sales & Marketing Director, owns the directory) with
+sales@ on Cc.
+
+> Hi Zara, I reached out to Sammy about this and her auto-reply pointed me toward
+> the team, so I'm bringing it to you since it's a marketing/directory question.
+>
+> Your "Top 25 Leadership Development Companies, United States" directory
 > (https://revenuebase.ai/companies/leadership-development-companies/united-states)
 > is missing our firm, and I'd like to get us listed with accurate data.
 >
