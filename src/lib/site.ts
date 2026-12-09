@@ -13,11 +13,10 @@ export const CTA_LABEL = 'Book a free 15-minute call';
 // Organization contactPoint in schema).
 export const BOOKING_URL = 'https://meetings-na2.hubspot.com/jcarter28';
 
-// Dedicated scheduler for the ELFE session — James runs the simulation and
-// debrief live over video, so it needs a longer slot than the 15-minute
-// Calibration Call. Scaffolded to the same calendar for now; SWAP this for the
-// dedicated ELFE meeting link once that longer meeting type exists in HubSpot.
-export const BOOKING_URL_ELFE = 'https://meetings-na2.hubspot.com/jcarter28';
+// Dedicated scheduler for the ELFE session — James runs the ~30-min simulation
+// and debrief live over video in a 60-minute one-on-one, separate from the
+// 15-minute Calibration Call.
+export const BOOKING_URL_ELFE = 'https://meetings-na2.hubspot.com/jcarterbl/elfe-meeting';
 
 // The live LFE demo — an interactive sample profile on a separate site
 // (demo.belegendary.org) with a completely different nav, so every link to it
