@@ -148,6 +148,41 @@ https://belegendary.org/assets/ldol-snail-terracotta.png.
 
 ---
 
+## Follow-ups (send ~2026-12-16 if no reply)
+
+Send each as a reply on the original thread (keep the "Re:" subject) so it
+threads under the first email. Short by design.
+
+### Follow-up 1 — RecruitersLineup (Malvin)
+
+> Hi Malvin, following up on the note below. We're already linking to your
+> roundup from our assessment page, so readers who need individual-leader
+> assessment are finding you through us. Would adding Be Legendary as the
+> team-level entry work on your end? I can send a one-paragraph description and
+> our logo today, ready to paste.
+
+### Follow-up 2 — Jake Jorgovan
+
+> Hi Jake, circling back on this. I know a comparison like yours is a lot to
+> maintain, so the row below is written to drop straight in, no work on your
+> side. Happy to send our logo and a one-line bio in whatever format you use.
+> Worth a spot?
+
+### Follow-up 3 — Clint Arthur
+
+> Hi Clint, following up on the note below. We're already citing your 2026 list
+> on our site as the resource for individual executive programs, so we're sending
+> people your way. Would a complementary team-level entry work for you? I'll send
+> a short blurb and our logo ready to drop in.
+
+### Follow-up 4 — RevenueBase (Zara, Cc sales@)
+
+> Hi Zara, just following up on getting Be Legendary added to your US Leadership
+> Development directory. It should be a quick record to add, and I'm happy to
+> send whatever fields you need in your format. What's the best way to get it in?
+
+---
+
 ## Pitch 1 — RecruitersLineup
 
 **To:** malvin@hrlineup.com
