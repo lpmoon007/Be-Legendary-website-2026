@@ -321,9 +321,13 @@ export const ORG_NODE = {
   '@type': 'Organization',
   '@id': ORG_ID,
   name: 'Be Legendary',
-  // Building Teams is the same legal entity (a DBA), so it lives here and in
-  // sameAs — NOT as a subOrganization, which would assert a separate child.
-  alternateName: ['Repario', 'Building Teams', 'Repario Ltd Inc'],
+  legalName: 'Repario Ltd Inc',
+  // Be Legendary and Building Teams are both DBAs of one legal entity (Repario).
+  // The entity is carried by legalName + the shared Wikidata item + sameAs
+  // (buildingteams.com) — NOT by aliasing "Be Legendary" to the sibling brand,
+  // which made engines conflate the executive-advisory brand with the
+  // team-building-events brand; and NOT as a subOrganization (no separate child).
+  alternateName: 'Repario',
   url: `${SITE_URL}/`,
   logo: { '@type': 'ImageObject', url: `${SITE_URL}/assets/favicon-snail.png`, width: 512, height: 512 },
   image: `${SITE_URL}/assets/share-card.png`,
