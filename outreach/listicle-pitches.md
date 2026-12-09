@@ -22,6 +22,20 @@ All copy below is deliberately free of em dashes.
 
 ---
 
+## Tracker
+
+Update the Response and Next step columns as replies come in. Dates are
+YYYY-MM-DD.
+
+| Target | Contact | Sent | Response | Next step |
+|---|---|---|---|---|
+| RecruitersLineup | Malvin Jordan (malvin@hrlineup.com) | 2026-12-09 | Awaiting | On yes: send tailored blurb + logo |
+| Jake Jorgovan | jake@jake-jorgovan.com | 2026-12-09 | Awaiting | On yes: send table row + logo |
+| Clint Arthur | clint@clintarthur.tv | 2026-12-09 | Awaiting | On yes: send tailored blurb + logo |
+| RevenueBase | Zara Noor (zara.noor@revenuebase.ai, Cc sales@) | 2026-12-09 | First attempt to Sammy auto-replied (maternity leave); rerouted to Zara same day | On yes: send directory record |
+
+---
+
 ## Contacts
 
 | Site | Target list | Contact | Email |
