@@ -78,7 +78,8 @@ engagement. No internal metric names.
 **Subject:** A team-level entry for your Executive Assessment Companies list
 
 > Hi Malvin, I run Be Legendary, an executive-team development firm and a DBA of
-> Repario. I read your "10 Best Executive Assessment Companies" roundup. Korn
+> Repario. I read your "10 Best Executive Assessment Companies" roundup
+> (https://www.recruiterslineup.com/best-executive-assessment-companies/). Korn
 > Ferry, Hogan, DDI and the rest are strong picks, and they share one thing: they
 > all assess the individual leader. Nothing on the list assesses the leadership
 > team as a unit.
@@ -100,11 +101,12 @@ engagement. No internal metric names.
 **To:** jake@jake-jorgovan.com
 **Subject:** A "best for" row for your leadership consulting firms comparison
 
-> Hi Jake, your leadership consultants and coaching firms comparison is one of
-> the more honest roundups out there, and it already spans the big search firms
-> and the global consultancies. One slot looks open: the boutique that runs a
-> focused team intervention rather than a cohort program or a search-and-assess
-> engagement.
+> Hi Jake, your leadership consultants and coaching firms comparison
+> (https://jake-jorgovan.com/blog/leadership-consultants-coaches-consulting-firms)
+> is one of the more honest roundups out there, and it already spans the big
+> search firms and the global consultancies. One slot looks open: the boutique
+> that runs a focused team intervention rather than a cohort program or a
+> search-and-assess engagement.
 >
 > That's us, Be Legendary. Here's a row pre-written for your format:
 >
@@ -125,7 +127,8 @@ engagement. No internal metric names.
 **To:** clint@clintarthur.tv
 **Subject:** A complementary entry for your 2026 Executive Development list
 
-> Hi Clint, I came across your "Best Executive Development Programs, 2026" list.
+> Hi Clint, I came across your "Best Executive Development Programs, 2026" list
+> (https://clintarthur.tv/best-executive-development-programs-2026-list/).
 > Between the university programs and your own Break Out Of Your Box offsite, it's
 > a strong lineup for developing the individual executive. Be Legendary works one
 > level over: we develop the senior team as a single decision-making unit.
@@ -145,7 +148,9 @@ engagement. No internal metric names.
 **Subject:** Add Be Legendary (Repario) to your US Leadership Development directory
 
 > Hi Sammy, your "Top 25 Leadership Development Companies, United States"
-> directory is missing our firm, and I'd like to get us listed with accurate data.
+> directory
+> (https://revenuebase.ai/companies/leadership-development-companies/united-states)
+> is missing our firm, and I'd like to get us listed with accurate data.
 >
 > **Company:** Be Legendary (legal entity: Repario; sister brand Building Teams /
 > Legendary Team Building)
