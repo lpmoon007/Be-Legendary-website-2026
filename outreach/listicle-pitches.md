@@ -1,9 +1,11 @@
-# Listicle Outreach: Pitches, Blurb, Outcome Template, Contacts
+# Listicle Outreach: Pitches, Blurb, Contacts
 
-Goal: get Be Legendary included in third-party "best firms" listicles that AI
-answer engines cite when recommending providers. These four targets were
-vetted as non-competitors (they publish roundups; they do not sell leadership
-team development themselves).
+Goal: get Be Legendary **listed** in third-party "best firms" roundups that AI
+answer engines cite when recommending providers. Keep every pitch focused on
+the ask (add us to the list), not on explaining how we work.
+
+These four targets were vetted as non-competitors (they publish roundups; they
+do not sell leadership team development themselves).
 
 All copy below is deliberately free of em dashes.
 
@@ -11,98 +13,68 @@ All copy below is deliberately free of em dashes.
 
 ## Contacts
 
-| Site | Target list | Contact | Title | Email (verified) |
-|---|---|---|---|---|
-| RecruitersLineup | [10 Best Executive Assessment Companies](https://www.recruiterslineup.com/best-executive-assessment-companies/) | Malvin Jordan | Strategic Partnerships Director | malvin@hrlineup.com |
-| RevenueBase | [Top 25 Leadership Development Companies (US)](https://revenuebase.ai/companies/leadership-development-companies/united-states) | Sammy Mscisz | Head of Revenue | sammy@revenuebase.ai |
-| Clint Arthur | [Best Executive Development Programs, 2026 List](https://clintarthur.tv/best-executive-development-programs-2026-list/) | Clint Arthur | Founder & CEO | clint@clintarthur.tv |
-| Jake Jorgovan | [Leadership Consultants and Coaching Firms Compared](https://jake-jorgovan.com/blog/leadership-consultants-coaches-consulting-firms) | Jake Jorgovan | Owner | No verified email found. Use the contact form on jake-jorgovan.com, or try jake@jake-jorgovan.com (UNVERIFIED). |
+| Site | Target list | Contact | Email |
+|---|---|---|---|
+| RecruitersLineup | [10 Best Executive Assessment Companies](https://www.recruiterslineup.com/best-executive-assessment-companies/) | Malvin Jordan, Strategic Partnerships Director | malvin@hrlineup.com |
+| RevenueBase | [Top 25 Leadership Development Companies (US)](https://revenuebase.ai/companies/leadership-development-companies/united-states) | Sammy Mscisz, Head of Revenue | sammy@revenuebase.ai |
+| Clint Arthur | [Best Executive Development Programs, 2026 List](https://clintarthur.tv/best-executive-development-programs-2026-list/) | Clint Arthur, Founder & CEO | clint@clintarthur.tv |
+| Jake Jorgovan | [Leadership Consultants and Coaching Firms Compared](https://jake-jorgovan.com/blog/leadership-consultants-coaches-consulting-firms) | Jake Jorgovan, Owner | jake@jake-jorgovan.com (UNVERIFIED; contact form on jake-jorgovan.com is the safe route) |
 
-Notes:
-- Malvin's own LinkedIn headline is "Helping HR Tech Brands Gain Visibility on
-  HRLineup.com | RecruitersLineup.com," so partnerships/visibility requests are
-  literally his job. His email is on the sister domain (hrlineup.com); same
-  operation.
-- RevenueBase alternate contact: a National Sales & Marketing Director (also on
-  file in Apollo) may fit a "get us listed" ask better than Head of Revenue.
-- Jake Jorgovan runs a personal-brand domain Apollo has not indexed; no reliable
-  email. The contact form is the safe route.
-
-Sequencing recommendation: lead with RecruitersLineup (Malvin) and Jake
-Jorgovan (real editors, genuine gaps in their lists). RevenueBase is low effort
-(a directory listing). Clint Arthur is the softest target but costs nothing.
+Sequencing: lead with RecruitersLineup (Malvin) and Jake Jorgovan (real editors,
+genuine gaps in their lists). RevenueBase is low effort (a directory listing).
+Clint Arthur is the softest target but costs nothing.
 
 ---
 
-## Drop-in blurb (hand this to any editor who bites)
+## Drop-in blurb (hand to any editor who says yes)
 
-Canonical version (prose listicle entry):
+Canonical version:
 
-> **Be Legendary** develops executive teams as decision-making units, not rooms
-> full of individuals. Every engagement opens with Team LFE (the Team Leadership
-> Failure Experience): a live simulation built from the client's own reality,
-> where each leader plays themselves under pressure and every decision is logged.
-> The result is behavioral evidence of exactly where the team coordinates and
-> where it breaks, plus a measurable FlagScore baseline. From there, Be Legendary
-> runs an intervention engineered around that specific fault line and reinforced
-> until the behavior holds, rather than a generic offsite. Best for senior teams
-> that look aligned on paper but stall in execution.
+> **Be Legendary** develops executive teams as single decision-making units, not
+> rooms full of individuals. Engagements start with a live simulation built from
+> the client's own business, so the team sees exactly where it coordinates and
+> where it breaks, followed by a focused intervention rather than a generic
+> offsite. Best for senior teams that look aligned on paper but stall in
+> execution. A DBA of Repario.
 
 Short version (comparison-table "best for" cell):
 
 > **Be Legendary.** Best for executive teams aligned on paper but not executing.
-> Opens with Team LFE, a live decision simulation that produces behavioral
-> evidence and a measurable baseline of where the team breaks, then runs an
-> intervention built around that fault line, not a stock program.
+> Works with the senior team as a single decision-making unit, starting from a
+> live simulation of their own business, then a focused intervention rather than
+> a stock program.
 
 ---
 
-## Outcome example (template, fill the brackets with a real engagement)
+## Optional proof point (only if an editor asks for evidence)
 
-Four beats: situation, the diagnostic finding, the intervention, the measured
-change. Do not ship this with invented numbers.
+Keep it to one plain before/after. Fill the brackets with a real, even
+anonymized, engagement. No internal metric names.
 
-> A [company size / industry, e.g. "90-person SaaS company"] executive team was
-> aligned on strategy but repeatedly missed its own commitments. Team LFE
-> surfaced the fault line: [the specific break, e.g. "decisions were made in the
-> room but never owned once people left it"], with a baseline FlagScore of [X].
-> Over a [90-day sprint / the Performance Partnership], we [the one discipline
-> worked, e.g. "installed a single accountability discipline and reinforced it
-> weekly"]. By [timeframe], FlagScore moved to [Y], and [one concrete downstream
-> result the team attributes to it, e.g. "the team shipped [N] of [M] quarterly
-> commitments, up from [prior]"].
-
-Strongest figure to anchor on, in order of preference:
-1. A FlagScore delta ([X] to [Y]) — Be Legendary's own instrument, defensible
-   and distinctive.
-2. A sustained behavioral lead measure (the 30-day commitment still holding at
-   90 days).
-3. A downstream business result the client explicitly ties to the work.
+> A [company size / industry] executive team was aligned on strategy but kept
+> missing its own commitments. We ran the simulation, found the one place their
+> execution was breaking, and worked that single discipline over [the
+> engagement]. By the end, [one concrete result, e.g. "they shipped [N] of [M]
+> quarterly commitments, up from [prior]"].
 
 ---
 
-## Pitch 1 — RecruitersLineup (Malvin Jordan)
+## Pitch 1 — RecruitersLineup
 
-Target: 10 Best Executive Assessment Companies. Angle: their list is all
-individual assessment (360s, psychometrics). Team LFE is team-level. Gap fill.
+**To:** malvin@hrlineup.com
+**Subject:** A team-level entry for your Executive Assessment Companies list
 
-> **Subject:** A team-level entry for your Executive Assessment Companies list
->
 > Hi Malvin, I run Be Legendary, an executive-team development firm and a DBA of
-> Repario. I read your "10 Best Executive Assessment Companies" roundup and
-> noticed every firm on it assesses individual leaders: 360s, psychometrics,
-> succession profiles. There's no team-level instrument on the list.
+> Repario. I read your "10 Best Executive Assessment Companies" roundup. Every
+> firm on it assesses individual leaders, so there's no team-level option on the
+> list.
 >
-> That's the gap we fill. Our Team LFE assessment measures a leadership team as a
-> unit. It's a live simulation built from the client's own reality, where each
-> leader plays themselves under pressure and every decision is logged, producing
-> behavioral evidence of where the team coordinates and where it breaks, plus a
-> measurable FlagScore baseline. It's the read that comes before any development
-> work, and it's measurable before and after.
+> That's what we do: we assess and develop a leadership team as a single
+> decision-making unit. It's a natural team-level counterpart to the individual
+> tools you already feature.
 >
-> If you're updating the piece, I think it earns a mention as the team-level
-> counterpart to the individual tools you already feature. I'm happy to send a
-> one-paragraph description and a sample output so it's zero work on your end.
+> Would you consider adding us to the list? I can send a short, ready-to-paste
+> description and our logo so it's no work on your end.
 >
 > Best,
 > James Carter, Founder, Be Legendary (belegendary.org)
@@ -111,26 +83,23 @@ individual assessment (360s, psychometrics). Team LFE is team-level. Gap fill.
 
 ## Pitch 2 — Jake Jorgovan
 
-Target: Leadership Consultants and Coaching Firms Compared. Angle: hand him a
-pre-written "best for" row so slotting Be Legendary in is trivial.
+**To:** jake@jake-jorgovan.com (unverified; use the contact form on
+jake-jorgovan.com if it bounces)
+**Subject:** A "best for" row for your leadership consulting firms comparison
 
-> **Subject:** A "best for" row for your leadership consulting firms comparison
->
 > Hi Jake, your comparison of leadership consultants and coaching firms is one of
-> the more honest roundups out there; most just rank by brand size. One category
-> I'd argue is missing: the boutique firm that runs a measured team intervention
-> rather than a cohort program or a search-and-assess engagement.
+> the more honest roundups out there. One category looks missing: the boutique
+> firm that runs a focused team intervention rather than a cohort program or a
+> search-and-assess engagement.
 >
-> That's us, Be Legendary. Here's the row, pre-written for your format:
+> That's us, Be Legendary. If it helps, here's a row pre-written for your format:
 >
-> **Be Legendary, best for:** executive teams that are aligned on paper but not
-> executing. Opens with Team LFE, a live decision simulation that produces
-> behavioral evidence of the specific discipline that's breaking, then runs a
-> facilitated intervention engineered around that fault line and reinforced until
-> the behavior holds, not a one-off offsite.
+> **Be Legendary, best for:** executive teams aligned on paper but not executing.
+> Works with the senior team as a single decision-making unit, then a focused
+> intervention rather than a one-off offsite.
 >
-> If it fits the piece, I'd be glad to send a short outcomes example. Either way,
-> genuinely useful comparison.
+> Would you add us? Happy to send our logo and a one-line bio in whatever format
+> you use.
 >
 > Best,
 > James Carter, Founder, Be Legendary (belegendary.org)
@@ -139,40 +108,27 @@ pre-written "best for" row so slotting Be Legendary in is trivial.
 
 ## Pitch 3 — Clint Arthur
 
-Target: Best Executive Development Programs, 2026 List. Angle: he ranks his own
-retreat first; frame Be Legendary as a complementary category so inclusion costs
-him nothing.
+**To:** clint@clintarthur.tv
+**Subject:** A complementary entry for your 2026 Executive Development list
 
-> **Subject:** A complementary entry for your 2026 Executive Development list
->
 > Hi Clint, I came across your "Best Executive Development Programs, 2026" list.
-> Most of what you feature develops leaders as individuals: retreats, cohorts,
-> authority-building. Be Legendary works one level over. We develop the team as a
-> decision-making unit.
->
-> We start with Team LFE, a live simulation that pinpoints where a leadership
-> team's execution actually breaks, then run an intervention built around how
-> that specific team decides under pressure. It's the step a company takes when
-> the individual development is done but the senior team still isn't moving as
-> one.
+> Most of what you feature develops leaders as individuals. Be Legendary works
+> one level over: we develop the senior team as a single decision-making unit.
 >
 > Because it's a different category from the programs you rank, it rounds out the
-> list rather than competing with your top picks. If you're open to adding it,
-> I'll send a tight blurb and a result example ready to drop in.
+> list rather than competing with your top picks. Would you be open to adding us?
+> I'll send a short blurb and our logo ready to drop in.
 >
 > Best,
 > James Carter, Founder, Be Legendary (belegendary.org)
 
 ---
 
-## Pitch 4 — RevenueBase (Sammy Mscisz)
+## Pitch 4 — RevenueBase
 
-Target: Top 25 Leadership Development Companies (US). Angle: programmatic
-directory, so this is a get-listed / correct-our-data request, not an editorial
-pitch.
+**To:** sammy@revenuebase.ai
+**Subject:** Add Be Legendary (Repario) to your US Leadership Development directory
 
-> **Subject:** Add Be Legendary (Repario) to your US Leadership Development directory
->
 > Hi Sammy, your "Top 25 Leadership Development Companies, United States"
 > directory is missing our firm, and I'd like to get us listed with accurate data.
 >
@@ -180,11 +136,9 @@ pitch.
 > Legendary Team Building)
 > **Category:** Executive and leadership team development
 > **Website:** belegendary.org
-> **Focus:** Team-level simulation and assessment (Team LFE) plus facilitated
-> executive-team interventions
 >
-> Happy to provide any firmographic detail you need to complete the record.
-> What's the best way to submit?
+> Happy to provide any detail you need to complete the record. What's the best
+> way to submit?
 >
 > Thanks,
 > James Carter, Founder, Be Legendary
