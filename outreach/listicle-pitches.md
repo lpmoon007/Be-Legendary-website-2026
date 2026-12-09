@@ -83,6 +83,57 @@ engagement. No internal metric names.
 
 ---
 
+## Reply kit (send the moment an editor says yes)
+
+**Logo to attach / link:** `public/assets/ldol-b-logo.png` (square, transparent
+PNG, 512x512). It is also served live at
+https://belegendary.org/assets/ldol-b-logo.png, so you can paste that URL into a
+reply instead of attaching a file. Alternative mark (the terracotta snail):
+https://belegendary.org/assets/ldol-snail-terracotta.png.
+
+**Boilerplate (one line):**
+
+> Be Legendary is an executive-team development firm (a DBA of Repario) that
+> develops senior teams as a single decision-making unit, for companies aligned
+> on paper but stalling in execution.
+
+**Standard prose entry (drop into a listicle):**
+
+> Be Legendary develops executive teams as a single decision-making unit, not a
+> room of individuals. Engagements open with a live simulation built from the
+> client's own business, so the team sees exactly where it coordinates and where
+> it breaks, followed by a focused intervention rather than a generic offsite.
+> Best for senior teams aligned on paper but stalling in execution.
+
+**Tailored to each responder:**
+
+- RecruitersLineup (assessment list):
+  > **Be Legendary — the team-level option.** Where the firms above assess
+  > individual leaders, Be Legendary assesses and develops the leadership team as
+  > a unit, using a live simulation of the client's own business. Best for senior
+  > teams aligned on paper but not executing. belegendary.org
+
+- Jake Jorgovan (comparison table row):
+  > **Be Legendary, best for:** executive teams aligned on paper but not
+  > executing. Works with the senior team as a single decision-making unit, then a
+  > focused intervention rather than a one-off offsite. belegendary.org
+
+- Clint Arthur (programs list):
+  > **Be Legendary — for the team, not the individual.** A different category from
+  > the programs here: it develops the senior team as a single decision-making
+  > unit, starting with a live simulation of the client's own business. Best for
+  > teams aligned on paper but stalling in execution. belegendary.org
+
+- RevenueBase (directory record):
+  > Company: Be Legendary
+  > Legal entity: Repario (sister brand: Building Teams / Legendary Team Building)
+  > Category: Executive and leadership team development
+  > Website: belegendary.org
+  > One line: Develops senior teams as a single decision-making unit, for
+  > companies aligned on paper but stalling in execution.
+
+---
+
 ## Pitch 1 — RecruitersLineup
 
 **To:** malvin@hrlineup.com
