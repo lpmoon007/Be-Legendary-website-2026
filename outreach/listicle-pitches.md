@@ -27,12 +27,12 @@ All copy below is deliberately free of em dashes.
 Update the Response and Next step columns as replies come in. Dates are
 YYYY-MM-DD.
 
-| Target | Contact | Sent | Response | Next step |
-|---|---|---|---|---|
-| RecruitersLineup | Malvin Jordan (malvin@hrlineup.com) | 2026-12-09 | Awaiting | On yes: send tailored blurb + logo |
-| Jake Jorgovan | jake@jake-jorgovan.com | 2026-12-09 | Awaiting | On yes: send table row + logo |
-| Clint Arthur | clint@clintarthur.tv | 2026-12-09 | Awaiting | On yes: send tailored blurb + logo |
-| RevenueBase | Zara Noor (zara.noor@revenuebase.ai, Cc sales@) | 2026-12-09 | First attempt to Sammy auto-replied (maternity leave); rerouted to Zara same day | On yes: send directory record |
+| Target | Contact | Sent | Follow-up | Response | Next step |
+|---|---|---|---|---|---|
+| RecruitersLineup | Malvin Jordan (malvin@hrlineup.com) | 2026-12-09 | 2026-12-17 | No reply yet | On yes: tailored blurb + logo. If silent by ~2026-12-24, leave it |
+| Jake Jorgovan | jake@jake-jorgovan.com | 2026-12-09 | 2026-12-17 | No reply yet | On yes: table row + logo. If silent by ~2026-12-24, leave it |
+| Clint Arthur | clint@clintarthur.tv | 2026-12-09 | 2026-12-17 | No reply yet | On yes: tailored blurb + logo. If silent by ~2026-12-24, leave it |
+| RevenueBase | Zara Noor (zara.noor@revenuebase.ai, Cc sales@) | 2026-12-09 | 2026-12-17 | Sammy auto-reply (maternity leave); rerouted to Zara same day; no reply yet | On yes: directory record |
 
 ---
 
