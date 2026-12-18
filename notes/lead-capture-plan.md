@@ -34,12 +34,16 @@ third problem. It does not, by itself, fix traffic volume (see "Honest ceiling")
    assessment, the report is "yours to download now," and the email field is
    headlined "Subscribe to field notes" (a newsletter). There's no incremental
    reason to give an email, so ~nobody does.
-2. **The tools are islands.** The pages that get the traffic and the AI citations
-   (leadership-team-meeting-agenda = 830 citations, offsite-agenda, coaching
-   questions, disagree-and-commit) do not funnel into the tools. The tools only
-   get the trickle who find them directly.
-3. **No capture on the homepage path**, where ~148 real human sessions land and
-   bounce.
+2. **The tools are islands.** ~~The high-citation pages do not funnel into the
+   tools.~~ CORRECTED on review (Dec 18): the shared `ArticleEndCTA` component
+   already defaults to leading with the free Break-Point assessment, and every
+   guide page uses it, so article-END routing is already in place. Two real gaps
+   remain: (a) the *in-body* CTA on those pages still leads with "Book a
+   Calibration Call" — the big ask — mid-read, before the end CTA; (b) a reader
+   who lands mid-article from an AI answer can bounce before reaching the end.
+3. ~~No capture on the homepage path.~~ CORRECTED (Dec 18): the homepage already
+   leads with the assessment in the header, hero, a dedicated section, and the
+   closing CTA. Homepage routing is done.
 
 Keep the "free on-screen result, no email" promise — it's deliberate and it's a
 GEO asset. The fix is to add an incremental, genuinely-more-valuable gated offer
@@ -61,19 +65,23 @@ on top of the free result, and to route traffic into it.
 - Tag every capture in HubSpot with `source=assessment|scorecard|calculator` and
   the break point, so it lands as a qualified lead, not a subscriber.
 
-### P2 — Route traffic into the tools. Can implement now.
-- Add a specific closing CTA into the matching tool on the high-citation /
-  high-traffic informational pages: meeting-agenda, offsite-agenda,
-  coaching-questions, disagree-and-commit, how-to-hold-accountable.
-  (e.g. agenda page → "Which of the five is your team weakest on? Take the
-  4-minute Break-Point read.")
-- Homepage: one inline, specific capture offer in the main scroll path.
+### P2 — Route traffic into the tools. MOSTLY ALREADY BUILT (confirmed Dec 18).
+- Article-end routing: DONE. `ArticleEndCTA` defaults to leading with the free
+  Break-Point assessment; every guide page uses it.
+- Homepage routing: DONE. Leads with the assessment throughout.
+- REMAINING (optional, editorial): on the highest-citation guides
+  (meeting-agenda = 830, disagree-and-commit = 327), the *in-body* primary CTA
+  still leads with "Book a Calibration Call." Consider softening it to the
+  4-minute assessment (the smaller yes) so the big ask isn't the first thing a
+  template-seeker is asked for. Per-page copy judgement — confirm before editing.
 
-### P3 — Capture the AI-answer audience. Can implement now (+ copy).
-- LLMs answer the question with your content and the reader never clicks. Give
-  them an on-site-only reason: the AI can't run their team's assessment,
-  benchmark or dollar figure. Add one line near the top of the most-cited pages:
-  "Run your own team's read in 4 minutes" → the tool.
+### P3 — Capture the AI-answer audience. Genuinely open.
+- LLMs answer the question with your content and the reader never clicks. The
+  assessment currently leads at the article END; a reader who lands mid-article
+  from an AI answer can bounce first. REMAINING: add one line near the TOP of the
+  most-cited pages — "The AI can't run your own team's read. Take the 4-minute
+  Break-Point Self-Assessment." → the tool. This is the one place a near-top hook
+  is worth the clutter; keep it to the 2–3 highest-citation pages, not sitewide.
 
 ### P4 — Qualify + measure. Mix (I wire it; you set HubSpot).
 - Pass GA4 client_id/session_id on the assessment/scorecard/calculator submits
@@ -82,9 +90,10 @@ on top of the free result, and to route traffic into it.
   is a qualified lead.
 - Define the HubSpot lifecycle: tool capture = lead (nurture), booked call = SQL.
 
-### P5 — Stop spam drowning real leads. Small, can implement now.
-- Add a honeypot + submit-time trap to the contact form so bot spam stops
-  filling HubSpot and the real captures become visible.
+### P5 — Stop spam drowning real leads. SHIPPED (Dec 18, commit 0143cec).
+- Honeypot + submit-time trap added to the contact form, checked client-side,
+  never sent to HubSpot. Trapped submits get a fake "sent" (bots learn nothing)
+  and don't fire the generate_lead event. Real submissions unaffected. Deployed.
 
 ---
 
