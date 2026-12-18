@@ -45,6 +45,12 @@ const schema = [
         <p style="margin-top:12px;font-size:15.5px;line-height:1.55;color:#4A473F;max-width:44ch;">Tell us what&rsquo;s going on with your team or what you&rsquo;d like to know. We read every message and reply personally &mdash; usually within one business day.</p>
 
         <form id="bl-contact" data-portal={HUBSPOT.portalId} data-guid={HUBSPOT.contactFormGuid} data-contact={CONTACT_EMAIL} style="margin-top:22px;display:flex;flex-direction:column;gap:14px;">
+          <!-- Honeypot: off-screen and skipped by keyboard; a real person never sees or fills it,
+               so any submit with it filled (or submitted too fast to be human) is dropped
+               client-side and never reaches HubSpot. Cuts the bot spam that buries real leads. -->
+          <div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden;">
+            <label>Company website<input name="website_url" type="text" tabindex="-1" autocomplete="off" /></label>
+          </div>
           <div class="bl-grid-collapse" style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
             <label style="font-size:13px;font-weight:600;color:#4A473F;display:flex;flex-direction:column;gap:6px;">First name
               <input name="firstname" type="text" required autocomplete="given-name" style="padding:13px 15px;border-radius:10px;border:1px solid rgba(27,24,16,0.22);background:#FFFDF9;color:#1B1810;font-size:16px;font-family:'Hanken Grotesk',sans-serif;outline:none;" />
@@ -113,8 +119,14 @@ const schema = [
     var sent = document.querySelector('.bl-contact-sent');
     var EMAIL_RE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
     var portal = form.dataset.portal, guid = form.dataset.guid, contact = form.dataset.contact;
+    var loadedAt = Date.now();
+    function showSent() { form.style.display = 'none'; if (sent) sent.style.display = 'block'; }
     form.addEventListener('submit', async function (e) {
       e.preventDefault();
+      // Spam traps: honeypot filled, or submitted faster than a human could type.
+      // Pretend success (no error for the bot to learn from) and never hit HubSpot.
+      var hp = form.website_url ? form.website_url.value.trim() : '';
+      if (hp || Date.now() - loadedAt < 2500) { showSent(); return; }
       var f = {
         firstname: form.firstname.value.trim(),
         lastname: form.lastname.value.trim(),
@@ -145,8 +157,7 @@ const schema = [
         err.style.visibility = 'visible';
         return;
       }
-      form.style.display = 'none';
-      if (sent) sent.style.display = 'block';
+      showSent();
       if (typeof window.gtag === 'function') window.gtag('event', 'generate_lead', { form: 'contact' });
     });
   })();
