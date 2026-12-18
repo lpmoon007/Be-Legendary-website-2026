@@ -75,13 +75,13 @@ on top of the free result, and to route traffic into it.
   4-minute assessment (the smaller yes) so the big ask isn't the first thing a
   template-seeker is asked for. Per-page copy judgement — confirm before editing.
 
-### P3 — Capture the AI-answer audience. Genuinely open.
-- LLMs answer the question with your content and the reader never clicks. The
-  assessment currently leads at the article END; a reader who lands mid-article
-  from an AI answer can bounce first. REMAINING: add one line near the TOP of the
-  most-cited pages — "The AI can't run your own team's read. Take the 4-minute
-  Break-Point Self-Assessment." → the tool. This is the one place a near-top hook
-  is worth the clutter; keep it to the 2–3 highest-citation pages, not sitewide.
+### P3 — Capture the AI-answer audience. SHIPPED (Dec 18, commit 8c44b91).
+- Added a compact near-top hook on the two highest-citation guides
+  (meeting-agenda = 830, disagree-and-commit = 327): one line making the point the
+  page and the AI that quoted it can't — neither tells you where your own team
+  breaks first — linking to the free, no-email 4-minute Break-Point read.
+  Deployed. Kept to the top 2 pages, not sitewide, to avoid clutter; extend to
+  the next-most-cited pages only if these two move the needle.
 
 ### P4 — Qualify + measure. Mix (I wire it; you set HubSpot).
 - Pass GA4 client_id/session_id on the assessment/scorecard/calculator submits
