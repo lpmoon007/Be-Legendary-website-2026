@@ -27,12 +27,16 @@ All copy below is deliberately free of em dashes.
 Update the Response and Next step columns as replies come in. Dates are
 YYYY-MM-DD.
 
+**Round 1 status (closed 2026-12-28):** 4 sent 12-09, followed up 12-17, zero
+replies. All closed, no response; no third email sent. The pitches, blurb, and
+reply kit below stay ready to reuse for a future round or a new target.
+
 | Target | Contact | Sent | Follow-up | Response | Next step |
 |---|---|---|---|---|---|
-| RecruitersLineup | Malvin Jordan (malvin@hrlineup.com) | 2026-12-09 | 2026-12-17 | No reply yet | On yes: tailored blurb + logo. If silent by ~2026-12-24, leave it |
-| Jake Jorgovan | jake@jake-jorgovan.com | 2026-12-09 | 2026-12-17 | No reply yet | On yes: table row + logo. If silent by ~2026-12-24, leave it |
-| Clint Arthur | clint@clintarthur.tv | 2026-12-09 | 2026-12-17 | No reply yet | On yes: tailored blurb + logo. If silent by ~2026-12-24, leave it |
-| RevenueBase | Zara Noor (zara.noor@revenuebase.ai, Cc sales@) | 2026-12-09 | 2026-12-17 | Sammy auto-reply (maternity leave); rerouted to Zara same day; no reply yet | On yes: directory record |
+| RecruitersLineup | Malvin Jordan (malvin@hrlineup.com) | 2026-12-09 | 2026-12-17 | No reply | **Closed, no response (2026-12-28).** No third email. Reply kit stays ready if they surface later |
+| Jake Jorgovan | jake@jake-jorgovan.com | 2026-12-09 | 2026-12-17 | No reply | **Closed, no response (2026-12-28).** No third email. Reply kit stays ready if they surface later |
+| Clint Arthur | clint@clintarthur.tv | 2026-12-09 | 2026-12-17 | No reply | **Closed, no response (2026-12-28).** No third email. Reply kit stays ready if they surface later |
+| RevenueBase | Zara Noor (zara.noor@revenuebase.ai, Cc sales@) | 2026-12-09 | 2026-12-17 | Sammy auto-reply (maternity leave); rerouted to Zara same day; no reply | **Closed, no response (2026-12-28).** No third email. Reply kit stays ready if they surface later |
 
 ---
 
