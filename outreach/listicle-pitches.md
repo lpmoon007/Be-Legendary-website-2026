@@ -359,12 +359,48 @@ notes/geo-seo-review-2026-12.md): our own page
 citations, and several commercial prompts have no matching page at all. Those are
 on-page GEO fixes, a different workstream from this outreach.
 
-## Contacts
+## Contacts and vetting (researched 2026-12-28)
 
-Open for all Round 2 targets. These are smaller sites than Round 1's, so the
-contact is usually a founder or editor reachable via an about/contact page or a
-byline. Say the word and I will find the name and email for each target you want to
-pursue, the way Round 1's contacts were sourced.
+I ran contact research on all five Tier 1 targets. **The vetting reshuffles the
+list hard: only one of the five is a clean, genuine third-party roundup.** The
+rest are competitor-owned marketing pages or low-quality aggregators. This is
+itself the finding: the pages AI engines cite for our prompts are dominated by
+vendors ranking themselves and AI-generated content farms, which you cannot simply
+ask to be "added" to. Details, honest and per the no-guessing rule (every site was
+blocked by the session network proxy except where noted, so most contacts are from
+the search index, not verified on the live page):
+
+| # | Site | Cites | Verdict | Contact | Email |
+|---|---|---|---|---|---|
+| 3 | bestexecutivecoaches.org | 5 | **PURSUE — genuine independent ranking site** (ranks outside firms like N2Growth, CEO Coaching Intl) | No named editor found | None published; web form only at https://www.bestexecutivecoaches.org/contact-us |
+| 1 | boon-health.com | 7 | **DROP — direct competitor.** Self-published vendor comparison; Boon ranks *itself* among the 10 and discloses "Boon is one of the providers compared" | Chris Henrichs, Co-Founder & Head of Partnerships (third-party data, not on site) | None; only the sales /demo form or LinkedIn |
+| 4 | hcmnext.com | 5 | **DROP — competitor-adjacent.** HR/recruitment consulting firm (Pune, India) publishing self-promo listicles, not neutral media | Milind Jadhav, founder | `info@hcmnext.com` (search-reported, NOT verified on page); verify before use |
+| 5 | axiobench.com | 3 | **SKIP — low-quality aggregator.** Operated by Global Commerce Media GmbH; the blogs describing it are AI-generated and name contradictory "editors." Smells like an AI content/ad farm | None verified (conflicting fake bylines) | None; web form only at https://axiobench.com/contact-us/ |
+| 2 | mightyfirms.com | 6 | **UNVERIFIED — could not confirm it exists as given.** Domain did not resolve and is absent from search indexes | None | None found |
+
+### What this means
+
+- **Send to one target: bestexecutivecoaches.org** (Pitch 7 above), via its
+  contact-us form since there is no public email. It is the only one of the five
+  that is a real independent ranking a buyer would trust and that might actually
+  add you.
+- The 7x and 6x "winners" by citation count (Boon, mightyfirms) are a competitor's
+  own page and an unverifiable domain. Chasing them is low-yield.
+- hcmnext and axiobench can be a quick, low-effort form/email submission if you
+  want volume, but neither is a quality signal and axiobench may be an ad farm.
+- Bigger takeaway for the GEO plan (noted in notes/geo-seo-review-2026-12.md):
+  because AI engines lean on vendor-owned comparisons and content farms for these
+  prompts, "get added to cited pages" is a weaker lever than it first looked. The
+  stronger plays are genuine independent directories that accept submissions,
+  earned media/PR, and the on-page GEO fixes to our own ranking pages.
+
+### Verify-before-send note
+
+All contacts above are search-index-derived (the proxy blocked the live sites,
+except boon-health which was confirmed directly). Before sending, open
+bestexecutivecoaches.org/contact-us in a browser to confirm the form, and if you
+want hcmnext, confirm `info@hcmnext.com` on their live contact page first. I did
+not email or submit anything to anyone.
 
 ---
 
