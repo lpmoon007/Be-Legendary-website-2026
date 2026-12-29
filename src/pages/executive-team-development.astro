@@ -7,9 +7,9 @@ import ResultsBand from '../components/ResultsBand.astro';
 import { SITE_URL, ORG_ID, SLUGS, CTA_URL } from '../lib/site';
 
 const path = SLUGS.executiveTeamDevelopment;
-const title = 'Executive Team Development: What Actually Builds a Team';
+const title = 'Executive & Leadership Team Development: What Actually Builds a Team';
 const description =
-  "Executive team development builds your leadership team's collective capability, not individuals one at a time. What the evidence says works — and why most programs fail.";
+  "Executive team development — also called leadership team development — builds your leadership team's collective capability, not individuals one at a time. What the evidence says works, and why most programs fail.";
 
 // The six-step engineered process — each step maps to a condition the evidence
 // rewards (Lacerenza et al., 2017). Development is the process; the experience
@@ -38,6 +38,7 @@ const methods = [
 
 const faqs = [
   ['What is executive team development?', 'Executive team development is the deliberate work of building the collective capability of a leadership team — how it decides, aligns, disagrees productively and executes together — rather than developing each executive individually. It is a distinction that matters: a company can develop strong individual leaders and still have a dysfunctional executive team if incentives are opposed, decision rights are unclear, or functional goals outrank enterprise goals. The enterprise value usually depends on the collective capacity, not the sum of the individuals.'],
+  ['Is leadership team development the same as executive team development?', 'For most teams, yes — the phrases are used interchangeably, and everything on this page applies to both. "Executive team development" emphasizes the C-suite; "leadership team development" is the same collective work, whether the leadership team in question is the executive team or a senior team a level down. The distinction worth drawing isn\'t executive versus leadership — it\'s developing the team as a collective versus developing its members one at a time. We do the former: build how the leadership team decides, aligns and executes together, as an engineered process measured against a baseline.'],
   ['How is executive team development different from leadership development, or team building?', 'Leader development increases an individual executive’s judgment, self-awareness and skill. Leadership (or team) development increases the collective capacity of the team and its system to produce leadership. Team building is often a single event. Executive team development, done seriously, is the ongoing, engineered process that builds collective capability over time — with diagnosis, practice, feedback, reinforcement and transfer to real work. The event can initiate it; it rarely completes it.'],
   ['Do executive team development programs actually work?', 'They can, and the evidence is stronger than most assume. The largest meta-analysis — 335 leadership-training samples — found substantial average effects on learning, on transfer to workplace behavior, and on organizational results. But those effects depend on design: a genuine needs analysis, feedback, multiple methods, real practice, spaced sessions rather than one event, and content matched to the role. The consistent failure point is transfer — organizations spend on the order of $60 billion a year on leadership development, and most of it never changes behavior at work. Design decides the outcome.'],
   ['What are good executive team development exercises?', 'The exercise is the least important variable. A strategy simulation, an off-road day, a day on the water, a facilitated operating session — any of them can develop a team or waste its time. What decides which is whether the exercise is a behavioral laboratory built around a diagnosed requirement, observed by someone who knows what they’re seeing, debriefed honestly, connected to real work, and reinforced afterward. We don’t sell exercises; we engineer development around them.'],
@@ -57,6 +58,7 @@ const schema = [
   ] },
   { '@type': 'Service', '@id': `${SITE_URL}${SLUGS.executiveTeamDevelopment}#service`,
     name: 'Executive Team Development',
+    alternateName: 'Leadership Team Development',
     serviceType: 'Executive leadership team development',
     provider: { '@id': ORG_ID },
     areaServed: 'US',
@@ -72,7 +74,7 @@ const schema = [
   description={description}
   path={path}
   ogType="website"
-  ogTitle="Executive Team Development — the version the evidence actually supports"
+  ogTitle="Executive & Leadership Team Development — the version the evidence actually supports"
   ogDescription="Building the collective capability of a leadership team, not developing individuals one at a time. Diagnosis, practice, feedback, reinforcement — engineered around real work."
   bodyBg="#15130E"
   schema={schema}
@@ -93,7 +95,7 @@ const schema = [
 
         <!-- short-answer / featured-snippet box -->
         <div class="bl-speakable" style="margin-top:34px;max-width:64ch;background:#EFE8DA;border-left:3px solid #C04A26;border-radius:0 12px 12px 0;padding:26px 28px;">
-          <p style="font-size:12px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#8A7F6C;margin-bottom:10px;">What is executive team development?</p>
+          <p style="font-size:12px;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#8A7F6C;margin-bottom:10px;">What is executive (or leadership) team development?</p>
           <p style="font-size:18px;line-height:1.62;color:#3A362D;">The deliberate work of building the <strong style="font-weight:700;">collective capability</strong> of a leadership team &mdash; how it decides, aligns, disagrees productively and executes together &mdash; rather than developing each executive individually. Done seriously, it is an <strong style="font-weight:700;">engineered process</strong>, not a course: diagnosis, real practice, feedback, reinforcement, and transfer to actual work.</p>
         </div>
 
