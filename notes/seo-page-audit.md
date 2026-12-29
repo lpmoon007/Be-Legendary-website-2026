@@ -39,6 +39,21 @@ intent in Google, so the depth is correct, not bloat.
 built around "executive team"; the higher-volume **"leadership team"** phrasings
 have no home.
 
+## Status (2026-12-29)
+
+Rec #1 decided and shipped: **James chose BROADEN.** Four existing pages were
+broadened to also target their "leadership team" phrasings (title/description +
+honest synonym FAQ in FAQPage schema; Service alternateName and the Rec #3 H1 fix
+where relevant), all deployed:
+- executive-team-development → "leadership team development" (1,000/mo)
+- executive-team-coaching-cost → "leadership team coaching" (210/KD6)
+- executive-team-alignment-consultant → "leadership team alignment" (260)
+- executive-team-assessment → "leadership team assessment" (90) + H1 fixed
+Rec #3 (assessment H1) done in the same pass. Rec #2 (internal-equity linking) and
+Rec #4 (authority/links) still open. Caveat from "What this does NOT fix" stands:
+broadening makes the pages eligible, but the 7M-rank domain still needs links to
+actually rank the 1,000/mo terms.
+
 ## Recommendations (ranked)
 
 1. **Cover the "leadership team" demand (biggest lever).** Decision needed on HOW:
