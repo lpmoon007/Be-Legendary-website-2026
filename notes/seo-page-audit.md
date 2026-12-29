@@ -49,7 +49,16 @@ where relevant), all deployed:
 - executive-team-coaching-cost → "leadership team coaching" (210/KD6)
 - executive-team-alignment-consultant → "leadership team alignment" (260)
 - executive-team-assessment → "leadership team assessment" (90) + H1 fixed
-Rec #3 (assessment H1) done in the same pass. Rec #2 (internal-equity linking) and
+Rec #3 (assessment H1) done in the same pass.
+
+Rec #2 (internal-equity linking) shipped 2026-12-29: the seven highest-cited /
+highest-impression guide pages linked only to other guides, so none of their
+authority reached the commercial pages. Added one matched commercial card to each
+"Keep reading" grid (meeting-agenda, state-of-execution, coaching-questions,
+hold-accountable -> executive-team-development; disagree-and-commit, set-priorities
+-> alignment-consultant; run-an-executive-team-meeting -> executive-team-building).
+All deployed, links verified in built HTML.
+
 Rec #4 (authority/links) still open. Caveat from "What this does NOT fix" stands:
 broadening makes the pages eligible, but the 7M-rank domain still needs links to
 actually rank the 1,000/mo terms.
