@@ -459,12 +459,23 @@ ranking (Otterly cites it 5x for "executive team coaching firms"). There is no
 published email and no named editor, so this goes through the **contact form at
 https://www.bestexecutivecoaches.org/contact-us**, not email.
 
-Live-verify status (2026-12-29): the site still does not resolve through this
-session's network proxy, so I could not open the form to confirm its fields. When
-you open /contact-us, just eyeball the fields (they are typically Name / Email /
-Subject / Message). The submission below is written to paste straight in.
+Live-verify status (2026-12-29): confirmed live.
+- It is a genuine independent ranking (the homepage reads "INDEPENDENT RANKINGS OF
+  THE BEST EXECUTIVE COACHES"). The ranked firms are individual/leadership
+  executive-coaching providers: N2Growth, CEO Coaching International, Korn Ferry,
+  BetterUp, Vistage, Marshall Goldsmith Group. So the team-level contrast in the
+  message below is accurate, and Be Legendary is not currently on it.
+- No email is published anywhere on the site (only a placeholder), and there is no
+  named editor and no "nominate a firm" / "get listed" link. The nav is just
+  Rankings, About, and Contact Us. So the contact form is the only path in.
+- The /contact-us form is a Squarespace form that loads via JavaScript; its scripts
+  are served from Squarespace CDNs this session does not allow, so I could not
+  enumerate the exact fields from source. Expect a standard Squarespace form: Name,
+  Email, Message, and possibly a Subject field. You will see the real fields when
+  you open the page.
 
-**Form submission:**
+**Form submission** (paste the Subject into a subject field if the form has one;
+otherwise lead the message with it):
 
 - **Name:** James Carter
 - **Email:** (your email — you fill this in on the form)
