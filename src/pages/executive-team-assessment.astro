@@ -7,9 +7,9 @@ import ResultsBand from '../components/ResultsBand.astro';
 import { SLUGS, CTA_URL, ORG_ID, SITE_URL } from '../lib/site';
 
 const path = SLUGS.executiveTeamAssessment;
-const title = 'Executive Team Assessment & Diagnostic Tools | Be Legendary';
+const title = 'Executive & Leadership Team Assessment Tools | Be Legendary';
 const description =
-  'Most executive team assessments measure individuals. A team-level diagnostic measures how the team actually decides, disagrees and follows through under pressure. The tools, and when to use each.';
+  'Most executive (or leadership) team assessments measure individuals. A team-level diagnostic measures how the team actually decides, disagrees and follows through under pressure. The tools, and when to use each.';
 
 const schema = [
   {
@@ -23,6 +23,7 @@ const schema = [
   {
     '@type': 'Service',
     name: 'Executive Team Assessment & Diagnostic',
+    alternateName: 'Leadership Team Assessment',
     provider: { '@id': ORG_ID },
     serviceType: 'Executive team assessment and diagnostic',
     description:
@@ -32,6 +33,7 @@ const schema = [
     '@type': 'FAQPage',
     mainEntity: [
       { '@type': 'Question', name: 'What is an executive team assessment and diagnostic tool?', acceptedAnswer: { '@type': 'Answer', text: 'It is a way to measure how an executive team performs as a unit, not who its members are as individuals. Most tools sold as "executive assessments" are individual psychometrics (personality, 360s). A team-level diagnostic measures the behavior between people: how the team decides, disagrees and follows through under pressure. Be Legendary measures that against the five components of the Flag Model and reports it as a FlagScore.' } },
+      { '@type': 'Question', name: 'Is a leadership team assessment the same as an executive team assessment?', acceptedAnswer: { '@type': 'Answer', text: 'Yes — they measure the same thing: how a senior team performs as a unit. "Executive team assessment" points at the C-suite; "leadership team assessment" is the same team-level read, whether the team is the executive team or a senior team a level down. In both cases the distinction that matters is team-level versus individual: a leadership team assessment measures how the group decides, disagrees and follows through together, not the personality of each member. Be Legendary measures that against the five components of the Flag Model and reports it as a FlagScore.' } },
       { '@type': 'Question', name: 'How is a team assessment different from individual psychometric assessments like Hogan or Korn Ferry?', acceptedAnswer: { '@type': 'Answer', text: 'Individual psychometrics tell you about each leader: their traits, drivers and derailers. They are useful for hiring and individual coaching. They do not tell you how the team coordinates, commits, or holds a standard when the stakes are real, because those are properties of the team, not the person. A team-level diagnostic observes the team in action and measures the collective behavior.' } },
       { '@type': 'Question', name: 'What executive team assessment tools does Be Legendary use?', acceptedAnswer: { '@type': 'Answer', text: 'Four, in increasing depth: the free Break-Point Self-Assessment (4 minutes), the FlagScore (the team\'s composite health across the five Flag Model components), the Team LFE (a live behavioral simulation that logs how the team actually decides under pressure), and the Executive Team Diagnostic (a three-week outside read with interviews, a live meeting observed, and an analysis).' } },
       { '@type': 'Question', name: 'Which executive team assessment should we start with?', acceptedAnswer: { '@type': 'Answer', text: 'Start with the free Break-Point Self-Assessment to see where your team is most likely to break first. If you want behavioral evidence rather than self-report, run the Team LFE. If you want a full outside read with a go or no-go recommendation, the Executive Team Diagnostic is the deepest option. Every paid step credits toward the next.' } },
@@ -67,7 +69,7 @@ const tools = [
         <a href="/" style="color:inherit;text-decoration:none;">Home</a><span>/</span><a href={SLUGS.teams} style="color:inherit;text-decoration:none;">For Teams</a><span>/</span><span style="color:#64010a;">Executive Team Assessment</span>
       </nav>
       <p style="display:inline-flex;align-items:center;gap:9px;font-size:12.5px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:#C04A26;margin-bottom:22px;"><span style="width:7px;height:7px;border-radius:50%;background:#C04A26;"></span>Executive team assessment &amp; diagnostics</p>
-      <h1 style="font-family:'Newsreader',serif;font-weight:400;font-size:clamp(38px,5.4vw,64px);line-height:1.02;letter-spacing:-0.022em;color:#3A0A0C;max-width:20ch;">Assess the team, <span style="font-style:italic;color:#C04A26;">not just the people on it.</span></h1>
+      <h1 style="font-family:'Newsreader',serif;font-weight:400;font-size:clamp(38px,5.4vw,64px);line-height:1.02;letter-spacing:-0.022em;color:#3A0A0C;max-width:20ch;">Executive team assessment: <span style="font-style:italic;color:#C04A26;">the team, not just the people on it.</span></h1>
       <p class="bl-speakable" style="margin-top:24px;font-size:19px;line-height:1.6;color:#4A3A34;max-width:58ch;">Most tools sold as "executive team assessments" measure individuals: personality, drivers, 360s. They tell you who your people are, not how the team performs under pressure. A <strong style="color:#3A0A0C;">team-level diagnostic</strong> measures the behavior between them: how the team decides, disagrees and follows through. That is where execution actually lives.</p>
       <div style="margin-top:32px;display:flex;align-items:center;gap:18px;flex-wrap:wrap;">
         <a href={SLUGS.breakPointAssessment} style="background:#C04A26;color:#fff;text-decoration:none;padding:16px 28px;border-radius:10px;font-weight:700;font-size:16px;display:inline-flex;align-items:center;gap:9px;box-shadow:0 14px 34px -16px rgba(192,74,38,0.6);">Take the free Break-Point Assessment <span>&rarr;</span></a>
