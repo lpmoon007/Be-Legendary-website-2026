@@ -452,13 +452,27 @@ email. Em dashes kept out, as before.
 > Best,
 > James Carter, Founder, Be Legendary (belegendary.org)
 
-### Pitch 7 — bestexecutivecoaches.org (Ranking the Best Executive Coaches)
+### Pitch 7 — bestexecutivecoaches.org (Ranking the Best Executive Coaches) — READY TO SEND
 
-**To:** [find contact]
-**Subject:** A team-level option for your 2026 executive coaches ranking
+**This is the one vetted Round 2 target to send.** It is a genuine independent
+ranking (Otterly cites it 5x for "executive team coaching firms"). There is no
+published email and no named editor, so this goes through the **contact form at
+https://www.bestexecutivecoaches.org/contact-us**, not email.
 
-> Hi [Name], your "Ranking the Best Executive Coaches for 2026" is a thorough list
-> of individual-leader coaching. I run Be Legendary (a DBA of Repario), and we work
+Live-verify status (2026-12-29): the site still does not resolve through this
+session's network proxy, so I could not open the form to confirm its fields. When
+you open /contact-us, just eyeball the fields (they are typically Name / Email /
+Subject / Message). The submission below is written to paste straight in.
+
+**Form submission:**
+
+- **Name:** James Carter
+- **Email:** (your email — you fill this in on the form)
+- **Subject:** A team-level option for your 2026 executive coaches ranking
+- **Message:**
+
+> Hello, your "Ranking the Best Executive Coaches for 2026" is a thorough list of
+> individual-leader coaching. I run Be Legendary (a DBA of Repario), and we work
 > one level over: the leadership team as a single decision-making unit.
 >
 > That contrast is the pitch. Where your ranked firms develop the individual
@@ -466,11 +480,21 @@ email. Em dashes kept out, as before.
 > the client's own business. Best for senior teams aligned on paper but stalling
 > in execution. It rounds out the list rather than competing with your top picks.
 >
-> Would you be open to adding us? I will send a short blurb and our logo ready to
-> paste.
+> Would you be open to adding us? I am happy to send a short blurb and our logo
+> ready to paste, and to answer anything about our methodology you need before
+> listing a firm.
 >
 > Best,
-> James Carter, Founder, Be Legendary (belegendary.org)
+> James Carter, Founder, Be Legendary
+> belegendary.org
+
+Note on cite-first: the "I cited your piece in ours" opener worked best in Round 1,
+but it is a weak fit here. bestexecutivecoaches.org ranks individual coaches, and
+the individual-coaching slot on our pages is already filled (Clint Arthur's list on
+/executive-team-development/, RecruitersLineup on /executive-team-assessment/).
+Adding a second citation for the same slot would be forced, so this pitch opens with
+the contrast instead. If you would rather lead with a genuine citation, say so and
+I will find a spot that actually earns it.
 
 ### Pitch 8 — hcmnext.com (Top Leadership Development Consulting Firms)
 
